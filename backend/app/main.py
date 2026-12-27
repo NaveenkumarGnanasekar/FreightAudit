@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import os
 from contextlib import asynccontextmanager
 from fastapi import Depends, FastAPI, HTTPException
@@ -26,11 +27,25 @@ app.include_router(documents.router)
 app.include_router(matching.router)
 app.include_router(review.router)
 app.include_router(dashboard.router)
+=======
+from fastapi import FastAPI
+from pydantic import BaseModel
+from app.audit.engine import audit
+
+app = FastAPI(title="FreightAudit")
+seen: set = set()  # demo only: replace with a database lookup
+
+class AuditRequest(BaseModel):
+    bill: dict
+    contract: dict
+    proof: dict
+>>>>>>> c166077caf9b88c329d011c5823808c8dd8b2865
 
 @app.get("/health")
 def health():
     return {"ok": True}
 
+<<<<<<< HEAD
 @app.post("/api/v1/login")
 def login(form: OAuth2PasswordRequestForm = Depends(), db=Depends(get_db)):
     user = db.scalar(select(User).where(User.email == form.username))
@@ -63,3 +78,8 @@ def list_bills(db=Depends(get_db),
                _=Depends(require("admin", "accounts_exec", "accounts_mgr", "auditor"))):
     rows = db.scalars(select(Bill).order_by(Bill.id.desc()).limit(100))
     return [{"id": b.id, "vendor": b.vendor, "lr_no": b.lr_no, "status": b.status, "findings": b.findings} for b in rows]
+=======
+@app.post("/api/v1/audit")
+def run_audit(r: AuditRequest):
+    return audit(r.bill, r.contract, r.proof, seen)
+>>>>>>> c166077caf9b88c329d011c5823808c8dd8b2865

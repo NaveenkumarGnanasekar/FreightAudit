@@ -1,6 +1,7 @@
 fastapi
 uvicorn
 pytest
+<<<<<<< HEAD
 sqlalchemy
 psycopg[binary]
 pyjwt
@@ -11,3 +12,5 @@ pillow
 pypdfium2
 numpy
 scikit-learn
+=======
+>>>>>>> c166077caf9b88c329d011c5823808c8dd8b2865

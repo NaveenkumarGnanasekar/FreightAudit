@@ -8,5 +8,8 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - run: pip install -r backend/requirements.txt
+<<<<<<< HEAD
       - run: sudo apt-get update && sudo apt-get install -y tesseract-ocr
+=======
+>>>>>>> c166077caf9b88c329d011c5823808c8dd8b2865
       - run: cd backend && pytest
