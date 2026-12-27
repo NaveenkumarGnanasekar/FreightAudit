@@ -2,8 +2,5 @@ __pycache__/
 .pytest_cache/
 node_modules/
 .env
-<<<<<<< HEAD
 *.db
 uploads/
-=======
->>>>>>> c166077caf9b88c329d011c5823808c8dd8b2865
