@@ -1,0 +1,33 @@
+services:
+  backend:
+    build: ./backend
+    ports: ["8000:8000"]
+    environment:
+      DATABASE_URL: postgresql+psycopg://postgres:devonly@db/freight
+      SECRET_KEY: dev-only-change-this-secret-key-before-deploy
+      ADMIN_EMAIL: admin@example.com
+      ADMIN_PASSWORD: change-me-123
+      UPLOAD_DIR: /data/uploads
+    volumes: ["uploads:/data/uploads"]
+    depends_on:
+      db: {condition: service_healthy}
+  web:
+    image: node:22-slim
+    working_dir: /web
+    volumes: ["./frontend:/web"]
+    command: sh -c "npm install && npm run dev -- --host"
+    environment: {API_URL: "http://backend:8000"}
+    ports: ["5173:5173"]
+  db:
+    image: pgvector/pgvector:pg16
+    environment: {POSTGRES_PASSWORD: devonly, POSTGRES_DB: freight}
+    volumes: ["pgdata:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d freight"]
+      interval: 5s
+      retries: 10
+  redis:
+    image: redis:7
+volumes:
+  pgdata:
+  uploads:

@@ -1,0 +1,10502 @@
+[
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0000",
+   "rate_per_t": 2400,
+   "weight_t": 13.5,
+   "detention": 0,
+   "extras": 0,
+   "total": 32400.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 13.5,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0001",
+   "rate_per_t": 2400,
+   "weight_t": 14.7,
+   "detention": 0,
+   "extras": 0,
+   "total": 35280.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 14.7,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0002",
+   "rate_per_t": 2400,
+   "weight_t": 9.2,
+   "detention": 800,
+   "extras": 0,
+   "total": 22880.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 9.2,
+   "wait_hours": 3
+  },
+  "error": "detention"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0003",
+   "rate_per_t": 2400,
+   "weight_t": 9.6,
+   "detention": 0,
+   "extras": 500,
+   "total": 23540.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 9.6,
+   "wait_hours": 3
+  },
+  "error": "extras"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0004",
+   "rate_per_t": 2400,
+   "weight_t": 9.0,
+   "detention": 800,
+   "extras": 0,
+   "total": 22400.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 9.0,
+   "wait_hours": 3
+  },
+  "error": "detention"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0005",
+   "rate_per_t": 2400,
+   "weight_t": 11.6,
+   "detention": 0,
+   "extras": 0,
+   "total": 27840.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 11.6,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0006",
+   "rate_per_t": 2400,
+   "weight_t": 15.4,
+   "detention": 0,
+   "extras": 0,
+   "total": 36960.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 15.4,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0007",
+   "rate_per_t": 2400,
+   "weight_t": 12.1,
+   "detention": 800,
+   "extras": 0,
+   "total": 29840.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 12.1,
+   "wait_hours": 3
+  },
+  "error": "detention"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0008",
+   "rate_per_t": 2400,
+   "weight_t": 15.2,
+   "detention": 0,
+   "extras": 500,
+   "total": 36980.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 15.2,
+   "wait_hours": 3
+  },
+  "error": "extras"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0009",
+   "rate_per_t": 2400,
+   "weight_t": 10.1,
+   "detention": 0,
+   "extras": 0,
+   "total": 24240.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 10.1,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0010",
+   "rate_per_t": 2400,
+   "weight_t": 18.7,
+   "detention": 0,
+   "extras": 500,
+   "total": 45380.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 18.7,
+   "wait_hours": 3
+  },
+  "error": "extras"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0011",
+   "rate_per_t": 2400,
+   "weight_t": 24.1,
+   "detention": 0,
+   "extras": 500,
+   "total": 58340.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 24.1,
+   "wait_hours": 3
+  },
+  "error": "extras"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0012",
+   "rate_per_t": 2400,
+   "weight_t": 18.0,
+   "detention": 0,
+   "extras": 0,
+   "total": 43200.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 18.0,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0013",
+   "rate_per_t": 2400,
+   "weight_t": 24.6,
+   "detention": 0,
+   "extras": 0,
+   "total": 59040.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 24.6,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0014",
+   "rate_per_t": 2400,
+   "weight_t": 17.5,
+   "detention": 0,
+   "extras": 0,
+   "total": 42000.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 17.5,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0015",
+   "rate_per_t": 2400,
+   "weight_t": 12.9,
+   "detention": 0,
+   "extras": 0,
+   "total": 30960.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 12.9,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0016",
+   "rate_per_t": 2400,
+   "weight_t": 17.2,
+   "detention": 0,
+   "extras": 500,
+   "total": 41780.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 17.2,
+   "wait_hours": 3
+  },
+  "error": "extras"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0017",
+   "rate_per_t": 2400,
+   "weight_t": 13.2,
+   "detention": 0,
+   "extras": 0,
+   "total": 31680.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 13.2,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0018",
+   "rate_per_t": 2400,
+   "weight_t": 9.8,
+   "detention": 0,
+   "extras": 500,
+   "total": 24020.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 9.8,
+   "wait_hours": 3
+  },
+  "error": "extras"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0019",
+   "rate_per_t": 2400,
+   "weight_t": 18.9,
+   "detention": 0,
+   "extras": 0,
+   "total": 45360.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 18.9,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0020",
+   "rate_per_t": 2400,
+   "weight_t": 9.7,
+   "detention": 0,
+   "extras": 0,
+   "total": 23280.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 9.7,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0021",
+   "rate_per_t": 2400,
+   "weight_t": 17.6,
+   "detention": 0,
+   "extras": 500,
+   "total": 42740.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 17.6,
+   "wait_hours": 3
+  },
+  "error": "extras"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0022",
+   "rate_per_t": 2400,
+   "weight_t": 11.5,
+   "detention": 800,
+   "extras": 0,
+   "total": 28400.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 11.5,
+   "wait_hours": 3
+  },
+  "error": "detention"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0023",
+   "rate_per_t": 2400,
+   "weight_t": 15.3,
+   "detention": 0,
+   "extras": 0,
+   "total": 36720.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 15.3,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0024",
+   "rate_per_t": 2400,
+   "weight_t": 17.4,
+   "detention": 0,
+   "extras": 0,
+   "total": 41760.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 15.9,
+   "wait_hours": 3
+  },
+  "error": "weight"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0025",
+   "rate_per_t": 2400,
+   "weight_t": 14.1,
+   "detention": 0,
+   "extras": 0,
+   "total": 33840.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 14.1,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0026",
+   "rate_per_t": 2400,
+   "weight_t": 21.5,
+   "detention": 0,
+   "extras": 0,
+   "total": 51600.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 21.5,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0027",
+   "rate_per_t": 2400,
+   "weight_t": 9.4,
+   "detention": 0,
+   "extras": 0,
+   "total": 22560.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 9.4,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0028",
+   "rate_per_t": 2400,
+   "weight_t": 16.9,
+   "detention": 0,
+   "extras": 0,
+   "total": 40560.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 16.9,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0029",
+   "rate_per_t": 2400,
+   "weight_t": 20.4,
+   "detention": 0,
+   "extras": 0,
+   "total": 48960.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 20.4,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0030",
+   "rate_per_t": 2400,
+   "weight_t": 18.4,
+   "detention": 0,
+   "extras": 0,
+   "total": 44160.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 18.4,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0031",
+   "rate_per_t": 2650,
+   "weight_t": 10.0,
+   "detention": 0,
+   "extras": 0,
+   "total": 26500.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 10.0,
+   "wait_hours": 3
+  },
+  "error": "rate"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0032",
+   "rate_per_t": 2400,
+   "weight_t": 10.8,
+   "detention": 0,
+   "extras": 0,
+   "total": 25920.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 10.8,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0033",
+   "rate_per_t": 2400,
+   "weight_t": 12.1,
+   "detention": 0,
+   "extras": 0,
+   "total": 29040.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 10.6,
+   "wait_hours": 3
+  },
+  "error": "weight"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0034",
+   "rate_per_t": 2400,
+   "weight_t": 15.2,
+   "detention": 0,
+   "extras": 0,
+   "total": 36480.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 15.2,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0035",
+   "rate_per_t": 2400,
+   "weight_t": 21.0,
+   "detention": 0,
+   "extras": 500,
+   "total": 50900.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 21.0,
+   "wait_hours": 3
+  },
+  "error": "extras"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0036",
+   "rate_per_t": 2400,
+   "weight_t": 21.4,
+   "detention": 0,
+   "extras": 0,
+   "total": 51360.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 21.4,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0037",
+   "rate_per_t": 2400,
+   "weight_t": 13.8,
+   "detention": 0,
+   "extras": 0,
+   "total": 33120.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 13.8,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0038",
+   "rate_per_t": 2400,
+   "weight_t": 18.1,
+   "detention": 0,
+   "extras": 500,
+   "total": 43940.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 18.1,
+   "wait_hours": 3
+  },
+  "error": "extras"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0039",
+   "rate_per_t": 2400,
+   "weight_t": 21.5,
+   "detention": 0,
+   "extras": 0,
+   "total": 51600.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 21.5,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0040",
+   "rate_per_t": 2400,
+   "weight_t": 22.3,
+   "detention": 0,
+   "extras": 0,
+   "total": 53520.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 22.3,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0041",
+   "rate_per_t": 2400,
+   "weight_t": 16.1,
+   "detention": 0,
+   "extras": 0,
+   "total": 38640.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 16.1,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0042",
+   "rate_per_t": 2400,
+   "weight_t": 9.0,
+   "detention": 0,
+   "extras": 0,
+   "total": 21600.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 9.0,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0043",
+   "rate_per_t": 2400,
+   "weight_t": 20.5,
+   "detention": 0,
+   "extras": 0,
+   "total": 49200.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 19.0,
+   "wait_hours": 3
+  },
+  "error": "weight"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0044",
+   "rate_per_t": 2650,
+   "weight_t": 12.8,
+   "detention": 0,
+   "extras": 0,
+   "total": 33920.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 12.8,
+   "wait_hours": 3
+  },
+  "error": "rate"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0045",
+   "rate_per_t": 2400,
+   "weight_t": 23.1,
+   "detention": 0,
+   "extras": 0,
+   "total": 55440.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 23.1,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0046",
+   "rate_per_t": 2400,
+   "weight_t": 9.9,
+   "detention": 0,
+   "extras": 0,
+   "total": 23760.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 8.4,
+   "wait_hours": 3
+  },
+  "error": "weight"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0047",
+   "rate_per_t": 2400,
+   "weight_t": 14.0,
+   "detention": 0,
+   "extras": 500,
+   "total": 34100.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 14.0,
+   "wait_hours": 3
+  },
+  "error": "extras"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0048",
+   "rate_per_t": 2400,
+   "weight_t": 10.0,
+   "detention": 0,
+   "extras": 0,
+   "total": 24000.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 10.0,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0049",
+   "rate_per_t": 2400,
+   "weight_t": 11.7,
+   "detention": 0,
+   "extras": 0,
+   "total": 28080.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 11.7,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0050",
+   "rate_per_t": 2400,
+   "weight_t": 10.2,
+   "detention": 0,
+   "extras": 0,
+   "total": 24480.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 10.2,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0051",
+   "rate_per_t": 2400,
+   "weight_t": 16.3,
+   "detention": 0,
+   "extras": 0,
+   "total": 39120.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 14.8,
+   "wait_hours": 3
+  },
+  "error": "weight"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0052",
+   "rate_per_t": 2400,
+   "weight_t": 10.9,
+   "detention": 0,
+   "extras": 0,
+   "total": 26160.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 9.4,
+   "wait_hours": 3
+  },
+  "error": "weight"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0053",
+   "rate_per_t": 2400,
+   "weight_t": 14.8,
+   "detention": 0,
+   "extras": 0,
+   "total": 35520.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 14.8,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0054",
+   "rate_per_t": 2650,
+   "weight_t": 23.0,
+   "detention": 0,
+   "extras": 0,
+   "total": 60950.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 23.0,
+   "wait_hours": 3
+  },
+  "error": "rate"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0055",
+   "rate_per_t": 2400,
+   "weight_t": 22.7,
+   "detention": 0,
+   "extras": 0,
+   "total": 54480.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 22.7,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0056",
+   "rate_per_t": 2400,
+   "weight_t": 20.0,
+   "detention": 0,
+   "extras": 0,
+   "total": 48000.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 20.0,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0057",
+   "rate_per_t": 2650,
+   "weight_t": 19.6,
+   "detention": 0,
+   "extras": 0,
+   "total": 51940.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 19.6,
+   "wait_hours": 3
+  },
+  "error": "rate"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0058",
+   "rate_per_t": 2400,
+   "weight_t": 24.3,
+   "detention": 0,
+   "extras": 0,
+   "total": 58320.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 24.3,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0059",
+   "rate_per_t": 2400,
+   "weight_t": 9.4,
+   "detention": 0,
+   "extras": 0,
+   "total": 22560.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 9.4,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0060",
+   "rate_per_t": 2400,
+   "weight_t": 11.9,
+   "detention": 0,
+   "extras": 0,
+   "total": 28560.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 11.9,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0061",
+   "rate_per_t": 2400,
+   "weight_t": 8.2,
+   "detention": 0,
+   "extras": 500,
+   "total": 20180.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 8.2,
+   "wait_hours": 3
+  },
+  "error": "extras"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0062",
+   "rate_per_t": 2400,
+   "weight_t": 11.1,
+   "detention": 0,
+   "extras": 0,
+   "total": 26640.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 11.1,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0063",
+   "rate_per_t": 2650,
+   "weight_t": 8.1,
+   "detention": 0,
+   "extras": 0,
+   "total": 21465.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 8.1,
+   "wait_hours": 3
+  },
+  "error": "rate"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0064",
+   "rate_per_t": 2400,
+   "weight_t": 17.1,
+   "detention": 0,
+   "extras": 500,
+   "total": 41540.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 17.1,
+   "wait_hours": 3
+  },
+  "error": "extras"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0065",
+   "rate_per_t": 2400,
+   "weight_t": 17.6,
+   "detention": 0,
+   "extras": 0,
+   "total": 42240.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 17.6,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0066",
+   "rate_per_t": 2400,
+   "weight_t": 19.7,
+   "detention": 800,
+   "extras": 0,
+   "total": 48080.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 19.7,
+   "wait_hours": 3
+  },
+  "error": "detention"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0067",
+   "rate_per_t": 2400,
+   "weight_t": 24.2,
+   "detention": 0,
+   "extras": 0,
+   "total": 58080.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 24.2,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0068",
+   "rate_per_t": 2400,
+   "weight_t": 15.8,
+   "detention": 800,
+   "extras": 0,
+   "total": 38720.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 15.8,
+   "wait_hours": 3
+  },
+  "error": "detention"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0069",
+   "rate_per_t": 2650,
+   "weight_t": 14.7,
+   "detention": 0,
+   "extras": 0,
+   "total": 38955.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 14.7,
+   "wait_hours": 3
+  },
+  "error": "rate"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0070",
+   "rate_per_t": 2400,
+   "weight_t": 16.2,
+   "detention": 0,
+   "extras": 0,
+   "total": 38880.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 14.7,
+   "wait_hours": 3
+  },
+  "error": "weight"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0071",
+   "rate_per_t": 2400,
+   "weight_t": 18.8,
+   "detention": 0,
+   "extras": 0,
+   "total": 45120.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 18.8,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0072",
+   "rate_per_t": 2400,
+   "weight_t": 11.2,
+   "detention": 0,
+   "extras": 0,
+   "total": 26880.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 11.2,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0073",
+   "rate_per_t": 2400,
+   "weight_t": 15.5,
+   "detention": 0,
+   "extras": 0,
+   "total": 37200.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 15.5,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0074",
+   "rate_per_t": 2400,
+   "weight_t": 13.8,
+   "detention": 0,
+   "extras": 0,
+   "total": 33120.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 13.8,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0075",
+   "rate_per_t": 2400,
+   "weight_t": 9.7,
+   "detention": 0,
+   "extras": 500,
+   "total": 23780.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 9.7,
+   "wait_hours": 3
+  },
+  "error": "extras"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0076",
+   "rate_per_t": 2400,
+   "weight_t": 10.6,
+   "detention": 0,
+   "extras": 0,
+   "total": 25440.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 10.6,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0077",
+   "rate_per_t": 2400,
+   "weight_t": 24.1,
+   "detention": 0,
+   "extras": 500,
+   "total": 58340.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 24.1,
+   "wait_hours": 3
+  },
+  "error": "extras"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0078",
+   "rate_per_t": 2400,
+   "weight_t": 8.4,
+   "detention": 0,
+   "extras": 0,
+   "total": 20160.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 8.4,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0079",
+   "rate_per_t": 2400,
+   "weight_t": 18.4,
+   "detention": 0,
+   "extras": 0,
+   "total": 44160.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 18.4,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0080",
+   "rate_per_t": 2400,
+   "weight_t": 18.8,
+   "detention": 0,
+   "extras": 0,
+   "total": 45120.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 18.8,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0081",
+   "rate_per_t": 2400,
+   "weight_t": 19.7,
+   "detention": 0,
+   "extras": 0,
+   "total": 47280.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 18.2,
+   "wait_hours": 3
+  },
+  "error": "weight"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0082",
+   "rate_per_t": 2400,
+   "weight_t": 11.6,
+   "detention": 0,
+   "extras": 0,
+   "total": 27840.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 10.1,
+   "wait_hours": 3
+  },
+  "error": "weight"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0083",
+   "rate_per_t": 2400,
+   "weight_t": 26.4,
+   "detention": 0,
+   "extras": 0,
+   "total": 63360.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 24.9,
+   "wait_hours": 3
+  },
+  "error": "weight"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0084",
+   "rate_per_t": 2400,
+   "weight_t": 16.2,
+   "detention": 0,
+   "extras": 0,
+   "total": 38880.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 16.2,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0085",
+   "rate_per_t": 2400,
+   "weight_t": 9.5,
+   "detention": 0,
+   "extras": 0,
+   "total": 22800.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 9.5,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0086",
+   "rate_per_t": 2400,
+   "weight_t": 20.7,
+   "detention": 0,
+   "extras": 0,
+   "total": 49680.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 20.7,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0087",
+   "rate_per_t": 2400,
+   "weight_t": 16.1,
+   "detention": 0,
+   "extras": 0,
+   "total": 38640.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 16.1,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0088",
+   "rate_per_t": 2400,
+   "weight_t": 16.8,
+   "detention": 0,
+   "extras": 0,
+   "total": 40320.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 16.8,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0089",
+   "rate_per_t": 2400,
+   "weight_t": 24.2,
+   "detention": 800,
+   "extras": 0,
+   "total": 58880.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 24.2,
+   "wait_hours": 3
+  },
+  "error": "detention"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0090",
+   "rate_per_t": 2400,
+   "weight_t": 14.1,
+   "detention": 800,
+   "extras": 0,
+   "total": 34640.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 14.1,
+   "wait_hours": 3
+  },
+  "error": "detention"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0091",
+   "rate_per_t": 2400,
+   "weight_t": 23.5,
+   "detention": 800,
+   "extras": 0,
+   "total": 57200.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 23.5,
+   "wait_hours": 3
+  },
+  "error": "detention"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0092",
+   "rate_per_t": 2400,
+   "weight_t": 13.1,
+   "detention": 0,
+   "extras": 0,
+   "total": 31440.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 13.1,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0093",
+   "rate_per_t": 2400,
+   "weight_t": 19.8,
+   "detention": 0,
+   "extras": 0,
+   "total": 47520.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 19.8,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0094",
+   "rate_per_t": 2400,
+   "weight_t": 16.8,
+   "detention": 0,
+   "extras": 0,
+   "total": 40320.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 16.8,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0095",
+   "rate_per_t": 2400,
+   "weight_t": 14.0,
+   "detention": 0,
+   "extras": 0,
+   "total": 33600.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 14.0,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0096",
+   "rate_per_t": 2400,
+   "weight_t": 17.1,
+   "detention": 800,
+   "extras": 0,
+   "total": 41840.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 17.1,
+   "wait_hours": 3
+  },
+  "error": "detention"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0097",
+   "rate_per_t": 2400,
+   "weight_t": 13.6,
+   "detention": 0,
+   "extras": 0,
+   "total": 32640.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 13.6,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0098",
+   "rate_per_t": 2400,
+   "weight_t": 18.4,
+   "detention": 0,
+   "extras": 0,
+   "total": 44160.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 18.4,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0099",
+   "rate_per_t": 2650,
+   "weight_t": 21.7,
+   "detention": 0,
+   "extras": 0,
+   "total": 57505.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 21.7,
+   "wait_hours": 3
+  },
+  "error": "rate"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0100",
+   "rate_per_t": 2400,
+   "weight_t": 20.6,
+   "detention": 0,
+   "extras": 0,
+   "total": 49440.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 20.6,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0101",
+   "rate_per_t": 2400,
+   "weight_t": 12.9,
+   "detention": 0,
+   "extras": 0,
+   "total": 30960.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 11.4,
+   "wait_hours": 3
+  },
+  "error": "weight"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0102",
+   "rate_per_t": 2400,
+   "weight_t": 14.0,
+   "detention": 0,
+   "extras": 0,
+   "total": 33600.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 14.0,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0103",
+   "rate_per_t": 2400,
+   "weight_t": 24.8,
+   "detention": 0,
+   "extras": 0,
+   "total": 59520.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 24.8,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0104",
+   "rate_per_t": 2400,
+   "weight_t": 16.0,
+   "detention": 0,
+   "extras": 0,
+   "total": 38400.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 16.0,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0105",
+   "rate_per_t": 2400,
+   "weight_t": 19.8,
+   "detention": 0,
+   "extras": 0,
+   "total": 47520.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 19.8,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0106",
+   "rate_per_t": 2400,
+   "weight_t": 15.6,
+   "detention": 0,
+   "extras": 0,
+   "total": 37440.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 15.6,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0107",
+   "rate_per_t": 2400,
+   "weight_t": 24.2,
+   "detention": 0,
+   "extras": 0,
+   "total": 58080.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 24.2,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0108",
+   "rate_per_t": 2400,
+   "weight_t": 9.4,
+   "detention": 0,
+   "extras": 0,
+   "total": 22560.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 9.4,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0109",
+   "rate_per_t": 2400,
+   "weight_t": 11.9,
+   "detention": 0,
+   "extras": 0,
+   "total": 28560.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 11.9,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0110",
+   "rate_per_t": 2400,
+   "weight_t": 15.2,
+   "detention": 0,
+   "extras": 0,
+   "total": 36480.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 13.7,
+   "wait_hours": 3
+  },
+  "error": "weight"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0111",
+   "rate_per_t": 2400,
+   "weight_t": 18.6,
+   "detention": 0,
+   "extras": 500,
+   "total": 45140.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 18.6,
+   "wait_hours": 3
+  },
+  "error": "extras"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0112",
+   "rate_per_t": 2400,
+   "weight_t": 23.8,
+   "detention": 0,
+   "extras": 0,
+   "total": 57120.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 22.3,
+   "wait_hours": 3
+  },
+  "error": "weight"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0113",
+   "rate_per_t": 2400,
+   "weight_t": 23.5,
+   "detention": 0,
+   "extras": 0,
+   "total": 56400.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 23.5,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0114",
+   "rate_per_t": 2400,
+   "weight_t": 21.6,
+   "detention": 0,
+   "extras": 0,
+   "total": 51840.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 21.6,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0115",
+   "rate_per_t": 2400,
+   "weight_t": 22.2,
+   "detention": 0,
+   "extras": 0,
+   "total": 53280.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 22.2,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0116",
+   "rate_per_t": 2400,
+   "weight_t": 23.5,
+   "detention": 0,
+   "extras": 0,
+   "total": 56400.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 23.5,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0117",
+   "rate_per_t": 2400,
+   "weight_t": 16.1,
+   "detention": 0,
+   "extras": 0,
+   "total": 38640.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 16.1,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0118",
+   "rate_per_t": 2400,
+   "weight_t": 15.4,
+   "detention": 0,
+   "extras": 0,
+   "total": 36960.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 15.4,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0119",
+   "rate_per_t": 2650,
+   "weight_t": 9.5,
+   "detention": 0,
+   "extras": 0,
+   "total": 25175.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 9.5,
+   "wait_hours": 3
+  },
+  "error": "rate"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0120",
+   "rate_per_t": 2400,
+   "weight_t": 15.9,
+   "detention": 0,
+   "extras": 0,
+   "total": 38160.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 15.9,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0121",
+   "rate_per_t": 2400,
+   "weight_t": 20.3,
+   "detention": 0,
+   "extras": 0,
+   "total": 48720.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 20.3,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0122",
+   "rate_per_t": 2400,
+   "weight_t": 24.9,
+   "detention": 0,
+   "extras": 0,
+   "total": 59760.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 24.9,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0123",
+   "rate_per_t": 2400,
+   "weight_t": 12.1,
+   "detention": 0,
+   "extras": 0,
+   "total": 29040.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 10.6,
+   "wait_hours": 3
+  },
+  "error": "weight"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0124",
+   "rate_per_t": 2400,
+   "weight_t": 21.7,
+   "detention": 0,
+   "extras": 0,
+   "total": 52080.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 21.7,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0125",
+   "rate_per_t": 2400,
+   "weight_t": 18.4,
+   "detention": 0,
+   "extras": 500,
+   "total": 44660.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 18.4,
+   "wait_hours": 3
+  },
+  "error": "extras"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0126",
+   "rate_per_t": 2400,
+   "weight_t": 24.7,
+   "detention": 0,
+   "extras": 0,
+   "total": 59280.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 24.7,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0127",
+   "rate_per_t": 2400,
+   "weight_t": 10.7,
+   "detention": 800,
+   "extras": 0,
+   "total": 26480.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 10.7,
+   "wait_hours": 3
+  },
+  "error": "detention"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0128",
+   "rate_per_t": 2400,
+   "weight_t": 10.2,
+   "detention": 0,
+   "extras": 0,
+   "total": 24480.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 10.2,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0129",
+   "rate_per_t": 2400,
+   "weight_t": 21.6,
+   "detention": 0,
+   "extras": 0,
+   "total": 51840.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 21.6,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0130",
+   "rate_per_t": 2400,
+   "weight_t": 17.0,
+   "detention": 0,
+   "extras": 0,
+   "total": 40800.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 17.0,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0131",
+   "rate_per_t": 2400,
+   "weight_t": 15.4,
+   "detention": 0,
+   "extras": 0,
+   "total": 36960.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 15.4,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0132",
+   "rate_per_t": 2400,
+   "weight_t": 22.0,
+   "detention": 0,
+   "extras": 0,
+   "total": 52800.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 22.0,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0133",
+   "rate_per_t": 2400,
+   "weight_t": 8.5,
+   "detention": 0,
+   "extras": 0,
+   "total": 20400.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 8.5,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0134",
+   "rate_per_t": 2400,
+   "weight_t": 13.0,
+   "detention": 0,
+   "extras": 0,
+   "total": 31200.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 13.0,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0135",
+   "rate_per_t": 2400,
+   "weight_t": 21.0,
+   "detention": 0,
+   "extras": 0,
+   "total": 50400.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 21.0,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0136",
+   "rate_per_t": 2650,
+   "weight_t": 12.4,
+   "detention": 0,
+   "extras": 0,
+   "total": 32860.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 12.4,
+   "wait_hours": 3
+  },
+  "error": "rate"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0137",
+   "rate_per_t": 2400,
+   "weight_t": 22.2,
+   "detention": 0,
+   "extras": 0,
+   "total": 53280.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 22.2,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0138",
+   "rate_per_t": 2400,
+   "weight_t": 23.5,
+   "detention": 0,
+   "extras": 0,
+   "total": 56400.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 23.5,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0139",
+   "rate_per_t": 2400,
+   "weight_t": 23.3,
+   "detention": 0,
+   "extras": 500,
+   "total": 56420.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 23.3,
+   "wait_hours": 3
+  },
+  "error": "extras"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0140",
+   "rate_per_t": 2400,
+   "weight_t": 21.9,
+   "detention": 800,
+   "extras": 0,
+   "total": 53360.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 21.9,
+   "wait_hours": 3
+  },
+  "error": "detention"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0141",
+   "rate_per_t": 2400,
+   "weight_t": 15.2,
+   "detention": 800,
+   "extras": 0,
+   "total": 37280.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 15.2,
+   "wait_hours": 3
+  },
+  "error": "detention"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0142",
+   "rate_per_t": 2400,
+   "weight_t": 10.2,
+   "detention": 0,
+   "extras": 0,
+   "total": 24480.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 10.2,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0143",
+   "rate_per_t": 2400,
+   "weight_t": 16.9,
+   "detention": 0,
+   "extras": 0,
+   "total": 40560.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 16.9,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0144",
+   "rate_per_t": 2400,
+   "weight_t": 22.8,
+   "detention": 0,
+   "extras": 0,
+   "total": 54720.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 22.8,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0145",
+   "rate_per_t": 2400,
+   "weight_t": 18.3,
+   "detention": 0,
+   "extras": 0,
+   "total": 43920.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 18.3,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0146",
+   "rate_per_t": 2400,
+   "weight_t": 12.4,
+   "detention": 0,
+   "extras": 0,
+   "total": 29760.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 10.9,
+   "wait_hours": 3
+  },
+  "error": "weight"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0147",
+   "rate_per_t": 2400,
+   "weight_t": 18.5,
+   "detention": 0,
+   "extras": 0,
+   "total": 44400.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 18.5,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0148",
+   "rate_per_t": 2400,
+   "weight_t": 17.5,
+   "detention": 0,
+   "extras": 0,
+   "total": 42000.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 17.5,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0149",
+   "rate_per_t": 2400,
+   "weight_t": 19.6,
+   "detention": 800,
+   "extras": 0,
+   "total": 47840.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 19.6,
+   "wait_hours": 3
+  },
+  "error": "detention"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0150",
+   "rate_per_t": 2400,
+   "weight_t": 17.4,
+   "detention": 0,
+   "extras": 0,
+   "total": 41760.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 17.4,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0151",
+   "rate_per_t": 2400,
+   "weight_t": 23.0,
+   "detention": 0,
+   "extras": 0,
+   "total": 55200.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 23.0,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0152",
+   "rate_per_t": 2400,
+   "weight_t": 12.2,
+   "detention": 0,
+   "extras": 0,
+   "total": 29280.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 12.2,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0153",
+   "rate_per_t": 2400,
+   "weight_t": 8.7,
+   "detention": 0,
+   "extras": 0,
+   "total": 20880.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 8.7,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0154",
+   "rate_per_t": 2400,
+   "weight_t": 16.6,
+   "detention": 800,
+   "extras": 0,
+   "total": 40640.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 16.6,
+   "wait_hours": 3
+  },
+  "error": "detention"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0155",
+   "rate_per_t": 2400,
+   "weight_t": 8.5,
+   "detention": 0,
+   "extras": 0,
+   "total": 20400.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 8.5,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0156",
+   "rate_per_t": 2400,
+   "weight_t": 15.5,
+   "detention": 0,
+   "extras": 500,
+   "total": 37700.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 15.5,
+   "wait_hours": 3
+  },
+  "error": "extras"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0157",
+   "rate_per_t": 2400,
+   "weight_t": 24.5,
+   "detention": 0,
+   "extras": 500,
+   "total": 59300.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 24.5,
+   "wait_hours": 3
+  },
+  "error": "extras"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0158",
+   "rate_per_t": 2400,
+   "weight_t": 16.7,
+   "detention": 0,
+   "extras": 0,
+   "total": 40080.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 16.7,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0159",
+   "rate_per_t": 2400,
+   "weight_t": 15.7,
+   "detention": 800,
+   "extras": 0,
+   "total": 38480.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 15.7,
+   "wait_hours": 3
+  },
+  "error": "detention"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0160",
+   "rate_per_t": 2400,
+   "weight_t": 21.7,
+   "detention": 800,
+   "extras": 0,
+   "total": 52880.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 21.7,
+   "wait_hours": 3
+  },
+  "error": "detention"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0161",
+   "rate_per_t": 2400,
+   "weight_t": 24.0,
+   "detention": 800,
+   "extras": 0,
+   "total": 58400.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 24.0,
+   "wait_hours": 3
+  },
+  "error": "detention"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0162",
+   "rate_per_t": 2400,
+   "weight_t": 22.9,
+   "detention": 0,
+   "extras": 0,
+   "total": 54960.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 22.9,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0163",
+   "rate_per_t": 2400,
+   "weight_t": 23.7,
+   "detention": 0,
+   "extras": 0,
+   "total": 56880.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 23.7,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0164",
+   "rate_per_t": 2400,
+   "weight_t": 22.3,
+   "detention": 0,
+   "extras": 0,
+   "total": 53520.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 22.3,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0165",
+   "rate_per_t": 2650,
+   "weight_t": 15.1,
+   "detention": 0,
+   "extras": 0,
+   "total": 40015.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 15.1,
+   "wait_hours": 3
+  },
+  "error": "rate"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0166",
+   "rate_per_t": 2400,
+   "weight_t": 15.5,
+   "detention": 0,
+   "extras": 0,
+   "total": 37200.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 15.5,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0167",
+   "rate_per_t": 2650,
+   "weight_t": 19.4,
+   "detention": 0,
+   "extras": 0,
+   "total": 51410.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 19.4,
+   "wait_hours": 3
+  },
+  "error": "rate"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0168",
+   "rate_per_t": 2400,
+   "weight_t": 9.2,
+   "detention": 0,
+   "extras": 0,
+   "total": 22080.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 9.2,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0169",
+   "rate_per_t": 2400,
+   "weight_t": 21.3,
+   "detention": 0,
+   "extras": 0,
+   "total": 51120.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 21.3,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0170",
+   "rate_per_t": 2400,
+   "weight_t": 24.0,
+   "detention": 0,
+   "extras": 0,
+   "total": 57600.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 24.0,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0171",
+   "rate_per_t": 2400,
+   "weight_t": 10.4,
+   "detention": 0,
+   "extras": 0,
+   "total": 24960.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 10.4,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0172",
+   "rate_per_t": 2400,
+   "weight_t": 24.4,
+   "detention": 0,
+   "extras": 0,
+   "total": 58560.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 24.4,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0173",
+   "rate_per_t": 2400,
+   "weight_t": 20.7,
+   "detention": 0,
+   "extras": 0,
+   "total": 49680.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 20.7,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0174",
+   "rate_per_t": 2400,
+   "weight_t": 16.3,
+   "detention": 0,
+   "extras": 0,
+   "total": 39120.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 14.8,
+   "wait_hours": 3
+  },
+  "error": "weight"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0175",
+   "rate_per_t": 2400,
+   "weight_t": 10.8,
+   "detention": 0,
+   "extras": 0,
+   "total": 25920.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 10.8,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0176",
+   "rate_per_t": 2650,
+   "weight_t": 10.7,
+   "detention": 0,
+   "extras": 0,
+   "total": 28355.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 10.7,
+   "wait_hours": 3
+  },
+  "error": "rate"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0177",
+   "rate_per_t": 2650,
+   "weight_t": 24.9,
+   "detention": 0,
+   "extras": 0,
+   "total": 65985.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 24.9,
+   "wait_hours": 3
+  },
+  "error": "rate"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0178",
+   "rate_per_t": 2400,
+   "weight_t": 13.8,
+   "detention": 0,
+   "extras": 0,
+   "total": 33120.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 13.8,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0179",
+   "rate_per_t": 2400,
+   "weight_t": 14.1,
+   "detention": 0,
+   "extras": 0,
+   "total": 33840.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 14.1,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0180",
+   "rate_per_t": 2400,
+   "weight_t": 20.3,
+   "detention": 0,
+   "extras": 0,
+   "total": 48720.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 20.3,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0181",
+   "rate_per_t": 2400,
+   "weight_t": 15.2,
+   "detention": 0,
+   "extras": 0,
+   "total": 36480.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 13.7,
+   "wait_hours": 3
+  },
+  "error": "weight"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0182",
+   "rate_per_t": 2400,
+   "weight_t": 15.5,
+   "detention": 0,
+   "extras": 0,
+   "total": 37200.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 15.5,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0183",
+   "rate_per_t": 2400,
+   "weight_t": 14.5,
+   "detention": 800,
+   "extras": 0,
+   "total": 35600.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 14.5,
+   "wait_hours": 3
+  },
+  "error": "detention"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0184",
+   "rate_per_t": 2400,
+   "weight_t": 18.6,
+   "detention": 800,
+   "extras": 0,
+   "total": 45440.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 18.6,
+   "wait_hours": 3
+  },
+  "error": "detention"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0185",
+   "rate_per_t": 2400,
+   "weight_t": 24.3,
+   "detention": 0,
+   "extras": 0,
+   "total": 58320.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 24.3,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0186",
+   "rate_per_t": 2400,
+   "weight_t": 24.7,
+   "detention": 0,
+   "extras": 0,
+   "total": 59280.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 24.7,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0187",
+   "rate_per_t": 2400,
+   "weight_t": 24.5,
+   "detention": 0,
+   "extras": 0,
+   "total": 58800.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 24.5,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0188",
+   "rate_per_t": 2400,
+   "weight_t": 9.4,
+   "detention": 0,
+   "extras": 0,
+   "total": 22560.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 9.4,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0189",
+   "rate_per_t": 2400,
+   "weight_t": 8.7,
+   "detention": 0,
+   "extras": 0,
+   "total": 20880.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 8.7,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0190",
+   "rate_per_t": 2400,
+   "weight_t": 12.6,
+   "detention": 0,
+   "extras": 0,
+   "total": 30240.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 12.6,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0191",
+   "rate_per_t": 2400,
+   "weight_t": 21.9,
+   "detention": 0,
+   "extras": 0,
+   "total": 52560.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 21.9,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0192",
+   "rate_per_t": 2400,
+   "weight_t": 14.9,
+   "detention": 800,
+   "extras": 0,
+   "total": 36560.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 14.9,
+   "wait_hours": 3
+  },
+  "error": "detention"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0193",
+   "rate_per_t": 2400,
+   "weight_t": 23.6,
+   "detention": 0,
+   "extras": 500,
+   "total": 57140.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 23.6,
+   "wait_hours": 3
+  },
+  "error": "extras"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0194",
+   "rate_per_t": 2400,
+   "weight_t": 16.4,
+   "detention": 0,
+   "extras": 0,
+   "total": 39360.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 16.4,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0195",
+   "rate_per_t": 2400,
+   "weight_t": 9.5,
+   "detention": 0,
+   "extras": 0,
+   "total": 22800.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 9.5,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0196",
+   "rate_per_t": 2400,
+   "weight_t": 21.6,
+   "detention": 0,
+   "extras": 0,
+   "total": 51840.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 21.6,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0197",
+   "rate_per_t": 2400,
+   "weight_t": 15.2,
+   "detention": 0,
+   "extras": 0,
+   "total": 36480.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 15.2,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0198",
+   "rate_per_t": 2400,
+   "weight_t": 12.6,
+   "detention": 0,
+   "extras": 0,
+   "total": 30240.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 12.6,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0199",
+   "rate_per_t": 2400,
+   "weight_t": 18.8,
+   "detention": 0,
+   "extras": 0,
+   "total": 45120.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 18.8,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0200",
+   "rate_per_t": 2400,
+   "weight_t": 9.4,
+   "detention": 0,
+   "extras": 0,
+   "total": 22560.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 9.4,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0201",
+   "rate_per_t": 2400,
+   "weight_t": 9.1,
+   "detention": 0,
+   "extras": 0,
+   "total": 21840.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 9.1,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0202",
+   "rate_per_t": 2400,
+   "weight_t": 15.7,
+   "detention": 0,
+   "extras": 0,
+   "total": 37680.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 15.7,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0203",
+   "rate_per_t": 2650,
+   "weight_t": 24.9,
+   "detention": 0,
+   "extras": 0,
+   "total": 65985.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 24.9,
+   "wait_hours": 3
+  },
+  "error": "rate"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0204",
+   "rate_per_t": 2400,
+   "weight_t": 23.8,
+   "detention": 0,
+   "extras": 0,
+   "total": 57120.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 23.8,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0205",
+   "rate_per_t": 2400,
+   "weight_t": 18.6,
+   "detention": 0,
+   "extras": 0,
+   "total": 44640.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 18.6,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0206",
+   "rate_per_t": 2400,
+   "weight_t": 17.0,
+   "detention": 0,
+   "extras": 0,
+   "total": 40800.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 17.0,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0207",
+   "rate_per_t": 2400,
+   "weight_t": 23.9,
+   "detention": 0,
+   "extras": 0,
+   "total": 57360.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 23.9,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0208",
+   "rate_per_t": 2400,
+   "weight_t": 12.5,
+   "detention": 0,
+   "extras": 0,
+   "total": 30000.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 12.5,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0209",
+   "rate_per_t": 2400,
+   "weight_t": 11.4,
+   "detention": 0,
+   "extras": 0,
+   "total": 27360.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 11.4,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0210",
+   "rate_per_t": 2400,
+   "weight_t": 18.7,
+   "detention": 800,
+   "extras": 0,
+   "total": 45680.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 18.7,
+   "wait_hours": 3
+  },
+  "error": "detention"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0211",
+   "rate_per_t": 2400,
+   "weight_t": 20.9,
+   "detention": 0,
+   "extras": 0,
+   "total": 50160.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 20.9,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0212",
+   "rate_per_t": 2400,
+   "weight_t": 15.6,
+   "detention": 0,
+   "extras": 0,
+   "total": 37440.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 15.6,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0213",
+   "rate_per_t": 2400,
+   "weight_t": 12.6,
+   "detention": 0,
+   "extras": 0,
+   "total": 30240.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 12.6,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0214",
+   "rate_per_t": 2400,
+   "weight_t": 24.9,
+   "detention": 0,
+   "extras": 0,
+   "total": 59760.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 24.9,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0215",
+   "rate_per_t": 2400,
+   "weight_t": 8.3,
+   "detention": 800,
+   "extras": 0,
+   "total": 20720.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 8.3,
+   "wait_hours": 3
+  },
+  "error": "detention"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0216",
+   "rate_per_t": 2400,
+   "weight_t": 17.4,
+   "detention": 0,
+   "extras": 0,
+   "total": 41760.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 17.4,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0217",
+   "rate_per_t": 2400,
+   "weight_t": 16.7,
+   "detention": 0,
+   "extras": 0,
+   "total": 40080.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 16.7,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0218",
+   "rate_per_t": 2400,
+   "weight_t": 23.9,
+   "detention": 0,
+   "extras": 0,
+   "total": 57360.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 23.9,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0219",
+   "rate_per_t": 2650,
+   "weight_t": 19.2,
+   "detention": 0,
+   "extras": 0,
+   "total": 50880.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 19.2,
+   "wait_hours": 3
+  },
+  "error": "rate"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0220",
+   "rate_per_t": 2400,
+   "weight_t": 19.2,
+   "detention": 800,
+   "extras": 0,
+   "total": 46880.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 19.2,
+   "wait_hours": 3
+  },
+  "error": "detention"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0221",
+   "rate_per_t": 2650,
+   "weight_t": 22.2,
+   "detention": 0,
+   "extras": 0,
+   "total": 58830.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 22.2,
+   "wait_hours": 3
+  },
+  "error": "rate"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0222",
+   "rate_per_t": 2400,
+   "weight_t": 24.5,
+   "detention": 0,
+   "extras": 0,
+   "total": 58800.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 24.5,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0223",
+   "rate_per_t": 2400,
+   "weight_t": 19.7,
+   "detention": 0,
+   "extras": 0,
+   "total": 47280.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 19.7,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0224",
+   "rate_per_t": 2400,
+   "weight_t": 13.8,
+   "detention": 0,
+   "extras": 0,
+   "total": 33120.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 13.8,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0225",
+   "rate_per_t": 2400,
+   "weight_t": 14.9,
+   "detention": 0,
+   "extras": 0,
+   "total": 35760.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 14.9,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0226",
+   "rate_per_t": 2400,
+   "weight_t": 24.7,
+   "detention": 0,
+   "extras": 0,
+   "total": 59280.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 24.7,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0227",
+   "rate_per_t": 2400,
+   "weight_t": 8.2,
+   "detention": 0,
+   "extras": 0,
+   "total": 19680.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 8.2,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0228",
+   "rate_per_t": 2400,
+   "weight_t": 15.3,
+   "detention": 0,
+   "extras": 0,
+   "total": 36720.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 15.3,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0229",
+   "rate_per_t": 2650,
+   "weight_t": 9.4,
+   "detention": 0,
+   "extras": 0,
+   "total": 24910.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 9.4,
+   "wait_hours": 3
+  },
+  "error": "rate"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0230",
+   "rate_per_t": 2400,
+   "weight_t": 22.8,
+   "detention": 0,
+   "extras": 0,
+   "total": 54720.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 22.8,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0231",
+   "rate_per_t": 2400,
+   "weight_t": 18.2,
+   "detention": 0,
+   "extras": 0,
+   "total": 43680.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 18.2,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0232",
+   "rate_per_t": 2400,
+   "weight_t": 8.8,
+   "detention": 0,
+   "extras": 0,
+   "total": 21120.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 8.8,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0233",
+   "rate_per_t": 2400,
+   "weight_t": 12.2,
+   "detention": 0,
+   "extras": 0,
+   "total": 29280.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 10.7,
+   "wait_hours": 3
+  },
+  "error": "weight"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0234",
+   "rate_per_t": 2400,
+   "weight_t": 8.1,
+   "detention": 0,
+   "extras": 0,
+   "total": 19440.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 8.1,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0235",
+   "rate_per_t": 2400,
+   "weight_t": 24.4,
+   "detention": 800,
+   "extras": 0,
+   "total": 59360.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 24.4,
+   "wait_hours": 3
+  },
+  "error": "detention"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0236",
+   "rate_per_t": 2400,
+   "weight_t": 13.5,
+   "detention": 0,
+   "extras": 0,
+   "total": 32400.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 13.5,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0237",
+   "rate_per_t": 2400,
+   "weight_t": 24.4,
+   "detention": 0,
+   "extras": 0,
+   "total": 58560.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 24.4,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0238",
+   "rate_per_t": 2400,
+   "weight_t": 11.7,
+   "detention": 0,
+   "extras": 0,
+   "total": 28080.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 11.7,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0239",
+   "rate_per_t": 2650,
+   "weight_t": 8.0,
+   "detention": 0,
+   "extras": 0,
+   "total": 21200.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 8.0,
+   "wait_hours": 3
+  },
+  "error": "rate"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0240",
+   "rate_per_t": 2400,
+   "weight_t": 9.4,
+   "detention": 0,
+   "extras": 0,
+   "total": 22560.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 9.4,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0241",
+   "rate_per_t": 2400,
+   "weight_t": 16.5,
+   "detention": 0,
+   "extras": 0,
+   "total": 39600.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 16.5,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0242",
+   "rate_per_t": 2400,
+   "weight_t": 12.2,
+   "detention": 0,
+   "extras": 0,
+   "total": 29280.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 12.2,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0243",
+   "rate_per_t": 2400,
+   "weight_t": 9.5,
+   "detention": 0,
+   "extras": 0,
+   "total": 22800.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 9.5,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0244",
+   "rate_per_t": 2400,
+   "weight_t": 10.4,
+   "detention": 0,
+   "extras": 500,
+   "total": 25460.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 10.4,
+   "wait_hours": 3
+  },
+  "error": "extras"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0245",
+   "rate_per_t": 2400,
+   "weight_t": 8.7,
+   "detention": 0,
+   "extras": 0,
+   "total": 20880.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 8.7,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0246",
+   "rate_per_t": 2400,
+   "weight_t": 13.1,
+   "detention": 0,
+   "extras": 0,
+   "total": 31440.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 13.1,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0247",
+   "rate_per_t": 2400,
+   "weight_t": 9.4,
+   "detention": 800,
+   "extras": 0,
+   "total": 23360.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 9.4,
+   "wait_hours": 3
+  },
+  "error": "detention"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0248",
+   "rate_per_t": 2400,
+   "weight_t": 22.5,
+   "detention": 0,
+   "extras": 0,
+   "total": 54000.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 22.5,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0249",
+   "rate_per_t": 2400,
+   "weight_t": 19.2,
+   "detention": 0,
+   "extras": 500,
+   "total": 46580.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 19.2,
+   "wait_hours": 3
+  },
+  "error": "extras"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0250",
+   "rate_per_t": 2400,
+   "weight_t": 14.6,
+   "detention": 0,
+   "extras": 0,
+   "total": 35040.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 14.6,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0251",
+   "rate_per_t": 2400,
+   "weight_t": 21.8,
+   "detention": 0,
+   "extras": 0,
+   "total": 52320.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 20.3,
+   "wait_hours": 3
+  },
+  "error": "weight"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0252",
+   "rate_per_t": 2400,
+   "weight_t": 10.5,
+   "detention": 0,
+   "extras": 500,
+   "total": 25700.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 10.5,
+   "wait_hours": 3
+  },
+  "error": "extras"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0253",
+   "rate_per_t": 2400,
+   "weight_t": 18.9,
+   "detention": 0,
+   "extras": 0,
+   "total": 45360.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 18.9,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0254",
+   "rate_per_t": 2400,
+   "weight_t": 22.0,
+   "detention": 800,
+   "extras": 0,
+   "total": 53600.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 22.0,
+   "wait_hours": 3
+  },
+  "error": "detention"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0255",
+   "rate_per_t": 2400,
+   "weight_t": 18.7,
+   "detention": 800,
+   "extras": 0,
+   "total": 45680.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 18.7,
+   "wait_hours": 3
+  },
+  "error": "detention"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0256",
+   "rate_per_t": 2400,
+   "weight_t": 10.4,
+   "detention": 800,
+   "extras": 0,
+   "total": 25760.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 10.4,
+   "wait_hours": 3
+  },
+  "error": "detention"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0257",
+   "rate_per_t": 2400,
+   "weight_t": 20.8,
+   "detention": 0,
+   "extras": 500,
+   "total": 50420.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 20.8,
+   "wait_hours": 3
+  },
+  "error": "extras"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0258",
+   "rate_per_t": 2400,
+   "weight_t": 22.2,
+   "detention": 0,
+   "extras": 0,
+   "total": 53280.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 22.2,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0259",
+   "rate_per_t": 2400,
+   "weight_t": 22.0,
+   "detention": 0,
+   "extras": 500,
+   "total": 53300.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 22.0,
+   "wait_hours": 3
+  },
+  "error": "extras"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0260",
+   "rate_per_t": 2400,
+   "weight_t": 21.6,
+   "detention": 0,
+   "extras": 0,
+   "total": 51840.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 21.6,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0261",
+   "rate_per_t": 2400,
+   "weight_t": 9.4,
+   "detention": 0,
+   "extras": 0,
+   "total": 22560.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 9.4,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0262",
+   "rate_per_t": 2400,
+   "weight_t": 10.3,
+   "detention": 0,
+   "extras": 0,
+   "total": 24720.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 10.3,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0263",
+   "rate_per_t": 2650,
+   "weight_t": 24.3,
+   "detention": 0,
+   "extras": 0,
+   "total": 64395.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 24.3,
+   "wait_hours": 3
+  },
+  "error": "rate"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0264",
+   "rate_per_t": 2400,
+   "weight_t": 22.2,
+   "detention": 800,
+   "extras": 0,
+   "total": 54080.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 22.2,
+   "wait_hours": 3
+  },
+  "error": "detention"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0265",
+   "rate_per_t": 2400,
+   "weight_t": 8.9,
+   "detention": 0,
+   "extras": 0,
+   "total": 21360.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 8.9,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0266",
+   "rate_per_t": 2400,
+   "weight_t": 18.6,
+   "detention": 0,
+   "extras": 0,
+   "total": 44640.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 18.6,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0267",
+   "rate_per_t": 2400,
+   "weight_t": 16.3,
+   "detention": 0,
+   "extras": 0,
+   "total": 39120.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 16.3,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0268",
+   "rate_per_t": 2400,
+   "weight_t": 15.8,
+   "detention": 0,
+   "extras": 0,
+   "total": 37920.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 15.8,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0269",
+   "rate_per_t": 2400,
+   "weight_t": 20.7,
+   "detention": 800,
+   "extras": 0,
+   "total": 50480.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 20.7,
+   "wait_hours": 3
+  },
+  "error": "detention"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0270",
+   "rate_per_t": 2400,
+   "weight_t": 23.3,
+   "detention": 0,
+   "extras": 0,
+   "total": 55920.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 23.3,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0271",
+   "rate_per_t": 2400,
+   "weight_t": 19.2,
+   "detention": 0,
+   "extras": 0,
+   "total": 46080.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 19.2,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0272",
+   "rate_per_t": 2400,
+   "weight_t": 22.2,
+   "detention": 0,
+   "extras": 0,
+   "total": 53280.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 20.7,
+   "wait_hours": 3
+  },
+  "error": "weight"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0273",
+   "rate_per_t": 2400,
+   "weight_t": 12.3,
+   "detention": 0,
+   "extras": 0,
+   "total": 29520.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 12.3,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0274",
+   "rate_per_t": 2400,
+   "weight_t": 22.4,
+   "detention": 0,
+   "extras": 0,
+   "total": 53760.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 22.4,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0275",
+   "rate_per_t": 2400,
+   "weight_t": 20.4,
+   "detention": 0,
+   "extras": 0,
+   "total": 48960.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 20.4,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0276",
+   "rate_per_t": 2400,
+   "weight_t": 13.4,
+   "detention": 0,
+   "extras": 0,
+   "total": 32160.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 11.9,
+   "wait_hours": 3
+  },
+  "error": "weight"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0277",
+   "rate_per_t": 2650,
+   "weight_t": 16.4,
+   "detention": 0,
+   "extras": 0,
+   "total": 43460.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 16.4,
+   "wait_hours": 3
+  },
+  "error": "rate"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0278",
+   "rate_per_t": 2400,
+   "weight_t": 9.3,
+   "detention": 0,
+   "extras": 0,
+   "total": 22320.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 9.3,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0279",
+   "rate_per_t": 2400,
+   "weight_t": 21.0,
+   "detention": 0,
+   "extras": 500,
+   "total": 50900.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 21.0,
+   "wait_hours": 3
+  },
+  "error": "extras"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0280",
+   "rate_per_t": 2400,
+   "weight_t": 18.8,
+   "detention": 0,
+   "extras": 0,
+   "total": 45120.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 18.8,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0281",
+   "rate_per_t": 2400,
+   "weight_t": 9.3,
+   "detention": 0,
+   "extras": 0,
+   "total": 22320.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 9.3,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0282",
+   "rate_per_t": 2400,
+   "weight_t": 13.6,
+   "detention": 0,
+   "extras": 0,
+   "total": 32640.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 13.6,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0283",
+   "rate_per_t": 2400,
+   "weight_t": 18.6,
+   "detention": 0,
+   "extras": 0,
+   "total": 44640.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 18.6,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0284",
+   "rate_per_t": 2400,
+   "weight_t": 8.2,
+   "detention": 0,
+   "extras": 0,
+   "total": 19680.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 8.2,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0285",
+   "rate_per_t": 2400,
+   "weight_t": 16.3,
+   "detention": 0,
+   "extras": 0,
+   "total": 39120.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 16.3,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0286",
+   "rate_per_t": 2400,
+   "weight_t": 21.3,
+   "detention": 0,
+   "extras": 0,
+   "total": 51120.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 19.8,
+   "wait_hours": 3
+  },
+  "error": "weight"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0287",
+   "rate_per_t": 2400,
+   "weight_t": 12.9,
+   "detention": 800,
+   "extras": 0,
+   "total": 31760.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 12.9,
+   "wait_hours": 3
+  },
+  "error": "detention"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0288",
+   "rate_per_t": 2400,
+   "weight_t": 14.4,
+   "detention": 0,
+   "extras": 0,
+   "total": 34560.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 12.9,
+   "wait_hours": 3
+  },
+  "error": "weight"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0289",
+   "rate_per_t": 2400,
+   "weight_t": 15.9,
+   "detention": 0,
+   "extras": 0,
+   "total": 38160.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 15.9,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0290",
+   "rate_per_t": 2400,
+   "weight_t": 24.9,
+   "detention": 800,
+   "extras": 0,
+   "total": 60560.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 24.9,
+   "wait_hours": 3
+  },
+  "error": "detention"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0291",
+   "rate_per_t": 2400,
+   "weight_t": 11.4,
+   "detention": 0,
+   "extras": 0,
+   "total": 27360.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 11.4,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0292",
+   "rate_per_t": 2400,
+   "weight_t": 23.9,
+   "detention": 0,
+   "extras": 0,
+   "total": 57360.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 23.9,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0293",
+   "rate_per_t": 2400,
+   "weight_t": 12.9,
+   "detention": 0,
+   "extras": 0,
+   "total": 30960.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 12.9,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0294",
+   "rate_per_t": 2400,
+   "weight_t": 23.4,
+   "detention": 0,
+   "extras": 0,
+   "total": 56160.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 21.9,
+   "wait_hours": 3
+  },
+  "error": "weight"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0295",
+   "rate_per_t": 2650,
+   "weight_t": 24.9,
+   "detention": 0,
+   "extras": 0,
+   "total": 65985.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 24.9,
+   "wait_hours": 3
+  },
+  "error": "rate"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0296",
+   "rate_per_t": 2400,
+   "weight_t": 11.6,
+   "detention": 0,
+   "extras": 0,
+   "total": 27840.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 11.6,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0297",
+   "rate_per_t": 2400,
+   "weight_t": 9.3,
+   "detention": 0,
+   "extras": 0,
+   "total": 22320.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 9.3,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0298",
+   "rate_per_t": 2400,
+   "weight_t": 10.4,
+   "detention": 800,
+   "extras": 0,
+   "total": 25760.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 10.4,
+   "wait_hours": 3
+  },
+  "error": "detention"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0299",
+   "rate_per_t": 2400,
+   "weight_t": 12.5,
+   "detention": 0,
+   "extras": 0,
+   "total": 30000.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 12.5,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0300",
+   "rate_per_t": 2400,
+   "weight_t": 10.3,
+   "detention": 800,
+   "extras": 0,
+   "total": 25520.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 10.3,
+   "wait_hours": 3
+  },
+  "error": "detention"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0301",
+   "rate_per_t": 2400,
+   "weight_t": 12.8,
+   "detention": 0,
+   "extras": 0,
+   "total": 30720.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 12.8,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0302",
+   "rate_per_t": 2400,
+   "weight_t": 20.0,
+   "detention": 0,
+   "extras": 0,
+   "total": 48000.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 20.0,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0303",
+   "rate_per_t": 2400,
+   "weight_t": 18.0,
+   "detention": 0,
+   "extras": 0,
+   "total": 43200.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 16.5,
+   "wait_hours": 3
+  },
+  "error": "weight"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0304",
+   "rate_per_t": 2400,
+   "weight_t": 14.7,
+   "detention": 0,
+   "extras": 0,
+   "total": 35280.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 14.7,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0305",
+   "rate_per_t": 2400,
+   "weight_t": 9.6,
+   "detention": 0,
+   "extras": 0,
+   "total": 23040.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 8.1,
+   "wait_hours": 3
+  },
+  "error": "weight"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0306",
+   "rate_per_t": 2650,
+   "weight_t": 19.6,
+   "detention": 0,
+   "extras": 0,
+   "total": 51940.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 19.6,
+   "wait_hours": 3
+  },
+  "error": "rate"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0307",
+   "rate_per_t": 2400,
+   "weight_t": 13.1,
+   "detention": 0,
+   "extras": 0,
+   "total": 31440.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 13.1,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0308",
+   "rate_per_t": 2650,
+   "weight_t": 15.1,
+   "detention": 0,
+   "extras": 0,
+   "total": 40015.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 15.1,
+   "wait_hours": 3
+  },
+  "error": "rate"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0309",
+   "rate_per_t": 2400,
+   "weight_t": 13.4,
+   "detention": 0,
+   "extras": 0,
+   "total": 32160.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 13.4,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0310",
+   "rate_per_t": 2400,
+   "weight_t": 8.0,
+   "detention": 0,
+   "extras": 0,
+   "total": 19200.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 8.0,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0311",
+   "rate_per_t": 2400,
+   "weight_t": 22.3,
+   "detention": 0,
+   "extras": 0,
+   "total": 53520.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 22.3,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0312",
+   "rate_per_t": 2400,
+   "weight_t": 24.0,
+   "detention": 0,
+   "extras": 0,
+   "total": 57600.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 24.0,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0313",
+   "rate_per_t": 2400,
+   "weight_t": 20.1,
+   "detention": 0,
+   "extras": 0,
+   "total": 48240.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 20.1,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0314",
+   "rate_per_t": 2400,
+   "weight_t": 12.3,
+   "detention": 0,
+   "extras": 0,
+   "total": 29520.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 12.3,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0315",
+   "rate_per_t": 2400,
+   "weight_t": 14.7,
+   "detention": 0,
+   "extras": 500,
+   "total": 35780.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 14.7,
+   "wait_hours": 3
+  },
+  "error": "extras"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0316",
+   "rate_per_t": 2650,
+   "weight_t": 9.3,
+   "detention": 0,
+   "extras": 0,
+   "total": 24645.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 9.3,
+   "wait_hours": 3
+  },
+  "error": "rate"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0317",
+   "rate_per_t": 2400,
+   "weight_t": 20.8,
+   "detention": 0,
+   "extras": 0,
+   "total": 49920.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 20.8,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0318",
+   "rate_per_t": 2400,
+   "weight_t": 12.8,
+   "detention": 0,
+   "extras": 0,
+   "total": 30720.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 12.8,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0319",
+   "rate_per_t": 2400,
+   "weight_t": 22.2,
+   "detention": 0,
+   "extras": 0,
+   "total": 53280.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 22.2,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0320",
+   "rate_per_t": 2400,
+   "weight_t": 18.8,
+   "detention": 0,
+   "extras": 0,
+   "total": 45120.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 18.8,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0321",
+   "rate_per_t": 2400,
+   "weight_t": 12.2,
+   "detention": 0,
+   "extras": 0,
+   "total": 29280.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 12.2,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0322",
+   "rate_per_t": 2400,
+   "weight_t": 15.4,
+   "detention": 0,
+   "extras": 0,
+   "total": 36960.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 15.4,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0323",
+   "rate_per_t": 2400,
+   "weight_t": 11.2,
+   "detention": 0,
+   "extras": 0,
+   "total": 26880.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 11.2,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0324",
+   "rate_per_t": 2650,
+   "weight_t": 21.3,
+   "detention": 0,
+   "extras": 0,
+   "total": 56445.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 21.3,
+   "wait_hours": 3
+  },
+  "error": "rate"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0325",
+   "rate_per_t": 2650,
+   "weight_t": 23.0,
+   "detention": 0,
+   "extras": 0,
+   "total": 60950.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 23.0,
+   "wait_hours": 3
+  },
+  "error": "rate"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0326",
+   "rate_per_t": 2400,
+   "weight_t": 23.5,
+   "detention": 800,
+   "extras": 0,
+   "total": 57200.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 23.5,
+   "wait_hours": 3
+  },
+  "error": "detention"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0327",
+   "rate_per_t": 2400,
+   "weight_t": 17.3,
+   "detention": 0,
+   "extras": 0,
+   "total": 41520.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 17.3,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0328",
+   "rate_per_t": 2650,
+   "weight_t": 8.8,
+   "detention": 0,
+   "extras": 0,
+   "total": 23320.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 8.8,
+   "wait_hours": 3
+  },
+  "error": "rate"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0329",
+   "rate_per_t": 2400,
+   "weight_t": 15.7,
+   "detention": 0,
+   "extras": 0,
+   "total": 37680.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 15.7,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0330",
+   "rate_per_t": 2400,
+   "weight_t": 19.0,
+   "detention": 0,
+   "extras": 0,
+   "total": 45600.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 19.0,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0331",
+   "rate_per_t": 2400,
+   "weight_t": 16.3,
+   "detention": 800,
+   "extras": 0,
+   "total": 39920.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 16.3,
+   "wait_hours": 3
+  },
+  "error": "detention"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0332",
+   "rate_per_t": 2400,
+   "weight_t": 11.7,
+   "detention": 0,
+   "extras": 0,
+   "total": 28080.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 10.2,
+   "wait_hours": 3
+  },
+  "error": "weight"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0333",
+   "rate_per_t": 2400,
+   "weight_t": 15.1,
+   "detention": 0,
+   "extras": 0,
+   "total": 36240.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 15.1,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0334",
+   "rate_per_t": 2400,
+   "weight_t": 13.1,
+   "detention": 0,
+   "extras": 0,
+   "total": 31440.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 13.1,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0335",
+   "rate_per_t": 2400,
+   "weight_t": 14.9,
+   "detention": 0,
+   "extras": 0,
+   "total": 35760.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 14.9,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0336",
+   "rate_per_t": 2400,
+   "weight_t": 13.1,
+   "detention": 800,
+   "extras": 0,
+   "total": 32240.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 13.1,
+   "wait_hours": 3
+  },
+  "error": "detention"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0337",
+   "rate_per_t": 2400,
+   "weight_t": 19.4,
+   "detention": 0,
+   "extras": 0,
+   "total": 46560.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 19.4,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0338",
+   "rate_per_t": 2400,
+   "weight_t": 10.8,
+   "detention": 0,
+   "extras": 0,
+   "total": 25920.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 10.8,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0339",
+   "rate_per_t": 2400,
+   "weight_t": 9.3,
+   "detention": 800,
+   "extras": 0,
+   "total": 23120.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 9.3,
+   "wait_hours": 3
+  },
+  "error": "detention"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0340",
+   "rate_per_t": 2400,
+   "weight_t": 24.9,
+   "detention": 0,
+   "extras": 0,
+   "total": 59760.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 23.4,
+   "wait_hours": 3
+  },
+  "error": "weight"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0341",
+   "rate_per_t": 2400,
+   "weight_t": 18.9,
+   "detention": 0,
+   "extras": 0,
+   "total": 45360.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 17.4,
+   "wait_hours": 3
+  },
+  "error": "weight"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0342",
+   "rate_per_t": 2400,
+   "weight_t": 24.9,
+   "detention": 0,
+   "extras": 0,
+   "total": 59760.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 23.4,
+   "wait_hours": 3
+  },
+  "error": "weight"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0343",
+   "rate_per_t": 2400,
+   "weight_t": 15.3,
+   "detention": 800,
+   "extras": 0,
+   "total": 37520.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 15.3,
+   "wait_hours": 3
+  },
+  "error": "detention"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0344",
+   "rate_per_t": 2400,
+   "weight_t": 11.3,
+   "detention": 0,
+   "extras": 0,
+   "total": 27120.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 11.3,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0345",
+   "rate_per_t": 2400,
+   "weight_t": 11.0,
+   "detention": 800,
+   "extras": 0,
+   "total": 27200.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 11.0,
+   "wait_hours": 3
+  },
+  "error": "detention"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0346",
+   "rate_per_t": 2400,
+   "weight_t": 9.5,
+   "detention": 0,
+   "extras": 0,
+   "total": 22800.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 9.5,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0347",
+   "rate_per_t": 2400,
+   "weight_t": 14.3,
+   "detention": 0,
+   "extras": 500,
+   "total": 34820.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 14.3,
+   "wait_hours": 3
+  },
+  "error": "extras"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0348",
+   "rate_per_t": 2400,
+   "weight_t": 11.4,
+   "detention": 0,
+   "extras": 0,
+   "total": 27360.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 11.4,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0349",
+   "rate_per_t": 2650,
+   "weight_t": 20.7,
+   "detention": 0,
+   "extras": 0,
+   "total": 54855.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 20.7,
+   "wait_hours": 3
+  },
+  "error": "rate"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0350",
+   "rate_per_t": 2400,
+   "weight_t": 14.5,
+   "detention": 800,
+   "extras": 0,
+   "total": 35600.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 14.5,
+   "wait_hours": 3
+  },
+  "error": "detention"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0351",
+   "rate_per_t": 2400,
+   "weight_t": 11.6,
+   "detention": 0,
+   "extras": 0,
+   "total": 27840.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 11.6,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0352",
+   "rate_per_t": 2400,
+   "weight_t": 13.7,
+   "detention": 0,
+   "extras": 0,
+   "total": 32880.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 13.7,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0353",
+   "rate_per_t": 2400,
+   "weight_t": 16.5,
+   "detention": 0,
+   "extras": 500,
+   "total": 40100.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 16.5,
+   "wait_hours": 3
+  },
+  "error": "extras"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0354",
+   "rate_per_t": 2400,
+   "weight_t": 24.5,
+   "detention": 0,
+   "extras": 0,
+   "total": 58800.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 24.5,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0355",
+   "rate_per_t": 2400,
+   "weight_t": 19.7,
+   "detention": 800,
+   "extras": 0,
+   "total": 48080.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 19.7,
+   "wait_hours": 3
+  },
+  "error": "detention"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0356",
+   "rate_per_t": 2400,
+   "weight_t": 18.7,
+   "detention": 0,
+   "extras": 0,
+   "total": 44880.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 18.7,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0357",
+   "rate_per_t": 2400,
+   "weight_t": 9.6,
+   "detention": 0,
+   "extras": 0,
+   "total": 23040.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 9.6,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0358",
+   "rate_per_t": 2400,
+   "weight_t": 16.0,
+   "detention": 0,
+   "extras": 0,
+   "total": 38400.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 14.5,
+   "wait_hours": 3
+  },
+  "error": "weight"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0359",
+   "rate_per_t": 2400,
+   "weight_t": 15.3,
+   "detention": 0,
+   "extras": 0,
+   "total": 36720.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 15.3,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0360",
+   "rate_per_t": 2400,
+   "weight_t": 22.4,
+   "detention": 0,
+   "extras": 0,
+   "total": 53760.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 22.4,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0361",
+   "rate_per_t": 2650,
+   "weight_t": 10.2,
+   "detention": 0,
+   "extras": 0,
+   "total": 27030.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 10.2,
+   "wait_hours": 3
+  },
+  "error": "rate"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0362",
+   "rate_per_t": 2400,
+   "weight_t": 21.6,
+   "detention": 0,
+   "extras": 0,
+   "total": 51840.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 20.1,
+   "wait_hours": 3
+  },
+  "error": "weight"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0363",
+   "rate_per_t": 2400,
+   "weight_t": 26.0,
+   "detention": 0,
+   "extras": 0,
+   "total": 62400.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 24.5,
+   "wait_hours": 3
+  },
+  "error": "weight"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0364",
+   "rate_per_t": 2650,
+   "weight_t": 8.0,
+   "detention": 0,
+   "extras": 0,
+   "total": 21200.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 8.0,
+   "wait_hours": 3
+  },
+  "error": "rate"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0365",
+   "rate_per_t": 2400,
+   "weight_t": 23.8,
+   "detention": 800,
+   "extras": 0,
+   "total": 57920.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 23.8,
+   "wait_hours": 3
+  },
+  "error": "detention"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0366",
+   "rate_per_t": 2400,
+   "weight_t": 24.0,
+   "detention": 0,
+   "extras": 0,
+   "total": 57600.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 22.5,
+   "wait_hours": 3
+  },
+  "error": "weight"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0367",
+   "rate_per_t": 2400,
+   "weight_t": 12.2,
+   "detention": 0,
+   "extras": 0,
+   "total": 29280.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 12.2,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0368",
+   "rate_per_t": 2400,
+   "weight_t": 11.8,
+   "detention": 0,
+   "extras": 0,
+   "total": 28320.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 11.8,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0369",
+   "rate_per_t": 2400,
+   "weight_t": 16.9,
+   "detention": 0,
+   "extras": 0,
+   "total": 40560.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 16.9,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0370",
+   "rate_per_t": 2400,
+   "weight_t": 25.5,
+   "detention": 0,
+   "extras": 0,
+   "total": 61200.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 24.0,
+   "wait_hours": 3
+  },
+  "error": "weight"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0371",
+   "rate_per_t": 2400,
+   "weight_t": 9.4,
+   "detention": 0,
+   "extras": 0,
+   "total": 22560.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 9.4,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0372",
+   "rate_per_t": 2400,
+   "weight_t": 8.0,
+   "detention": 0,
+   "extras": 0,
+   "total": 19200.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 8.0,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0373",
+   "rate_per_t": 2400,
+   "weight_t": 12.0,
+   "detention": 0,
+   "extras": 0,
+   "total": 28800.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 12.0,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0374",
+   "rate_per_t": 2400,
+   "weight_t": 19.0,
+   "detention": 0,
+   "extras": 0,
+   "total": 45600.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 19.0,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0375",
+   "rate_per_t": 2400,
+   "weight_t": 24.4,
+   "detention": 0,
+   "extras": 0,
+   "total": 58560.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 24.4,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0376",
+   "rate_per_t": 2650,
+   "weight_t": 17.0,
+   "detention": 0,
+   "extras": 0,
+   "total": 45050.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 17.0,
+   "wait_hours": 3
+  },
+  "error": "rate"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0377",
+   "rate_per_t": 2400,
+   "weight_t": 19.9,
+   "detention": 0,
+   "extras": 0,
+   "total": 47760.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 19.9,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0378",
+   "rate_per_t": 2400,
+   "weight_t": 9.7,
+   "detention": 0,
+   "extras": 0,
+   "total": 23280.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 9.7,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0379",
+   "rate_per_t": 2400,
+   "weight_t": 16.9,
+   "detention": 0,
+   "extras": 500,
+   "total": 41060.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 16.9,
+   "wait_hours": 3
+  },
+  "error": "extras"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0380",
+   "rate_per_t": 2400,
+   "weight_t": 11.3,
+   "detention": 0,
+   "extras": 0,
+   "total": 27120.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 11.3,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0381",
+   "rate_per_t": 2400,
+   "weight_t": 11.8,
+   "detention": 0,
+   "extras": 500,
+   "total": 28820.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 11.8,
+   "wait_hours": 3
+  },
+  "error": "extras"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0382",
+   "rate_per_t": 2400,
+   "weight_t": 8.0,
+   "detention": 800,
+   "extras": 0,
+   "total": 20000.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 8.0,
+   "wait_hours": 3
+  },
+  "error": "detention"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0383",
+   "rate_per_t": 2400,
+   "weight_t": 14.6,
+   "detention": 0,
+   "extras": 0,
+   "total": 35040.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 13.1,
+   "wait_hours": 3
+  },
+  "error": "weight"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0384",
+   "rate_per_t": 2400,
+   "weight_t": 12.7,
+   "detention": 0,
+   "extras": 0,
+   "total": 30480.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 12.7,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0385",
+   "rate_per_t": 2400,
+   "weight_t": 19.0,
+   "detention": 0,
+   "extras": 0,
+   "total": 45600.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 19.0,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0386",
+   "rate_per_t": 2400,
+   "weight_t": 16.1,
+   "detention": 0,
+   "extras": 0,
+   "total": 38640.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 16.1,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0387",
+   "rate_per_t": 2400,
+   "weight_t": 17.3,
+   "detention": 0,
+   "extras": 0,
+   "total": 41520.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 17.3,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0388",
+   "rate_per_t": 2400,
+   "weight_t": 24.3,
+   "detention": 0,
+   "extras": 0,
+   "total": 58320.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 24.3,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0389",
+   "rate_per_t": 2400,
+   "weight_t": 8.9,
+   "detention": 0,
+   "extras": 0,
+   "total": 21360.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 8.9,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0390",
+   "rate_per_t": 2650,
+   "weight_t": 16.5,
+   "detention": 0,
+   "extras": 0,
+   "total": 43725.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 16.5,
+   "wait_hours": 3
+  },
+  "error": "rate"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0391",
+   "rate_per_t": 2400,
+   "weight_t": 9.4,
+   "detention": 0,
+   "extras": 0,
+   "total": 22560.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 9.4,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0392",
+   "rate_per_t": 2400,
+   "weight_t": 19.3,
+   "detention": 0,
+   "extras": 0,
+   "total": 46320.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 19.3,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0393",
+   "rate_per_t": 2400,
+   "weight_t": 11.9,
+   "detention": 0,
+   "extras": 0,
+   "total": 28560.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 11.9,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0394",
+   "rate_per_t": 2650,
+   "weight_t": 19.8,
+   "detention": 0,
+   "extras": 0,
+   "total": 52470.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 19.8,
+   "wait_hours": 3
+  },
+  "error": "rate"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0395",
+   "rate_per_t": 2650,
+   "weight_t": 14.2,
+   "detention": 0,
+   "extras": 0,
+   "total": 37630.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 14.2,
+   "wait_hours": 3
+  },
+  "error": "rate"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0396",
+   "rate_per_t": 2400,
+   "weight_t": 11.4,
+   "detention": 0,
+   "extras": 0,
+   "total": 27360.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 11.4,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0397",
+   "rate_per_t": 2400,
+   "weight_t": 20.6,
+   "detention": 800,
+   "extras": 0,
+   "total": 50240.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 20.6,
+   "wait_hours": 3
+  },
+  "error": "detention"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0398",
+   "rate_per_t": 2400,
+   "weight_t": 10.6,
+   "detention": 0,
+   "extras": 0,
+   "total": 25440.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 9.1,
+   "wait_hours": 3
+  },
+  "error": "weight"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0399",
+   "rate_per_t": 2400,
+   "weight_t": 24.5,
+   "detention": 0,
+   "extras": 0,
+   "total": 58800.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 24.5,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0400",
+   "rate_per_t": 2400,
+   "weight_t": 21.0,
+   "detention": 0,
+   "extras": 0,
+   "total": 50400.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 21.0,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0401",
+   "rate_per_t": 2400,
+   "weight_t": 11.9,
+   "detention": 0,
+   "extras": 0,
+   "total": 28560.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 11.9,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0402",
+   "rate_per_t": 2400,
+   "weight_t": 12.5,
+   "detention": 0,
+   "extras": 0,
+   "total": 30000.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 12.5,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0403",
+   "rate_per_t": 2400,
+   "weight_t": 9.9,
+   "detention": 0,
+   "extras": 500,
+   "total": 24260.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 9.9,
+   "wait_hours": 3
+  },
+  "error": "extras"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0404",
+   "rate_per_t": 2400,
+   "weight_t": 16.4,
+   "detention": 0,
+   "extras": 0,
+   "total": 39360.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 16.4,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0405",
+   "rate_per_t": 2400,
+   "weight_t": 24.7,
+   "detention": 0,
+   "extras": 0,
+   "total": 59280.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 23.2,
+   "wait_hours": 3
+  },
+  "error": "weight"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0406",
+   "rate_per_t": 2400,
+   "weight_t": 15.1,
+   "detention": 0,
+   "extras": 0,
+   "total": 36240.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 15.1,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0407",
+   "rate_per_t": 2400,
+   "weight_t": 24.1,
+   "detention": 0,
+   "extras": 0,
+   "total": 57840.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 24.1,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0408",
+   "rate_per_t": 2400,
+   "weight_t": 23.7,
+   "detention": 0,
+   "extras": 0,
+   "total": 56880.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 23.7,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0409",
+   "rate_per_t": 2400,
+   "weight_t": 11.6,
+   "detention": 0,
+   "extras": 500,
+   "total": 28340.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 11.6,
+   "wait_hours": 3
+  },
+  "error": "extras"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0410",
+   "rate_per_t": 2400,
+   "weight_t": 10.4,
+   "detention": 0,
+   "extras": 0,
+   "total": 24960.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 10.4,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0411",
+   "rate_per_t": 2400,
+   "weight_t": 20.1,
+   "detention": 0,
+   "extras": 0,
+   "total": 48240.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 20.1,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0412",
+   "rate_per_t": 2400,
+   "weight_t": 14.7,
+   "detention": 0,
+   "extras": 0,
+   "total": 35280.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 14.7,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0413",
+   "rate_per_t": 2400,
+   "weight_t": 20.5,
+   "detention": 0,
+   "extras": 0,
+   "total": 49200.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 20.5,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0414",
+   "rate_per_t": 2400,
+   "weight_t": 23.8,
+   "detention": 0,
+   "extras": 0,
+   "total": 57120.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 23.8,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0415",
+   "rate_per_t": 2400,
+   "weight_t": 11.2,
+   "detention": 800,
+   "extras": 0,
+   "total": 27680.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 11.2,
+   "wait_hours": 3
+  },
+  "error": "detention"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0416",
+   "rate_per_t": 2400,
+   "weight_t": 20.7,
+   "detention": 0,
+   "extras": 0,
+   "total": 49680.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 20.7,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0417",
+   "rate_per_t": 2650,
+   "weight_t": 13.3,
+   "detention": 0,
+   "extras": 0,
+   "total": 35245.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 13.3,
+   "wait_hours": 3
+  },
+  "error": "rate"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0418",
+   "rate_per_t": 2400,
+   "weight_t": 22.3,
+   "detention": 0,
+   "extras": 0,
+   "total": 53520.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 22.3,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0419",
+   "rate_per_t": 2400,
+   "weight_t": 15.5,
+   "detention": 0,
+   "extras": 0,
+   "total": 37200.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 15.5,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0420",
+   "rate_per_t": 2400,
+   "weight_t": 8.0,
+   "detention": 0,
+   "extras": 0,
+   "total": 19200.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 8.0,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0421",
+   "rate_per_t": 2650,
+   "weight_t": 9.4,
+   "detention": 0,
+   "extras": 0,
+   "total": 24910.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 9.4,
+   "wait_hours": 3
+  },
+  "error": "rate"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0422",
+   "rate_per_t": 2400,
+   "weight_t": 24.2,
+   "detention": 0,
+   "extras": 0,
+   "total": 58080.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 24.2,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0423",
+   "rate_per_t": 2400,
+   "weight_t": 17.5,
+   "detention": 0,
+   "extras": 0,
+   "total": 42000.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 17.5,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0424",
+   "rate_per_t": 2400,
+   "weight_t": 14.5,
+   "detention": 0,
+   "extras": 0,
+   "total": 34800.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 14.5,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0425",
+   "rate_per_t": 2650,
+   "weight_t": 22.0,
+   "detention": 0,
+   "extras": 0,
+   "total": 58300.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 22.0,
+   "wait_hours": 3
+  },
+  "error": "rate"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0426",
+   "rate_per_t": 2400,
+   "weight_t": 11.0,
+   "detention": 0,
+   "extras": 0,
+   "total": 26400.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 9.5,
+   "wait_hours": 3
+  },
+  "error": "weight"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0427",
+   "rate_per_t": 2400,
+   "weight_t": 11.3,
+   "detention": 800,
+   "extras": 0,
+   "total": 27920.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 11.3,
+   "wait_hours": 3
+  },
+  "error": "detention"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0428",
+   "rate_per_t": 2400,
+   "weight_t": 23.6,
+   "detention": 0,
+   "extras": 0,
+   "total": 56640.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 23.6,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0429",
+   "rate_per_t": 2400,
+   "weight_t": 15.0,
+   "detention": 0,
+   "extras": 0,
+   "total": 36000.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 13.5,
+   "wait_hours": 3
+  },
+  "error": "weight"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0430",
+   "rate_per_t": 2650,
+   "weight_t": 8.5,
+   "detention": 0,
+   "extras": 0,
+   "total": 22525.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 8.5,
+   "wait_hours": 3
+  },
+  "error": "rate"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0431",
+   "rate_per_t": 2650,
+   "weight_t": 12.2,
+   "detention": 0,
+   "extras": 0,
+   "total": 32330.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 12.2,
+   "wait_hours": 3
+  },
+  "error": "rate"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0432",
+   "rate_per_t": 2400,
+   "weight_t": 8.7,
+   "detention": 0,
+   "extras": 0,
+   "total": 20880.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 8.7,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0433",
+   "rate_per_t": 2400,
+   "weight_t": 15.9,
+   "detention": 0,
+   "extras": 0,
+   "total": 38160.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 15.9,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0434",
+   "rate_per_t": 2400,
+   "weight_t": 12.4,
+   "detention": 0,
+   "extras": 0,
+   "total": 29760.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 12.4,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0435",
+   "rate_per_t": 2400,
+   "weight_t": 23.3,
+   "detention": 0,
+   "extras": 0,
+   "total": 55920.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 23.3,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0436",
+   "rate_per_t": 2400,
+   "weight_t": 14.2,
+   "detention": 0,
+   "extras": 0,
+   "total": 34080.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 14.2,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0437",
+   "rate_per_t": 2400,
+   "weight_t": 24.3,
+   "detention": 0,
+   "extras": 500,
+   "total": 58820.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 24.3,
+   "wait_hours": 3
+  },
+  "error": "extras"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0438",
+   "rate_per_t": 2400,
+   "weight_t": 8.7,
+   "detention": 0,
+   "extras": 0,
+   "total": 20880.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 8.7,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0439",
+   "rate_per_t": 2400,
+   "weight_t": 23.7,
+   "detention": 0,
+   "extras": 0,
+   "total": 56880.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 23.7,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0440",
+   "rate_per_t": 2400,
+   "weight_t": 8.1,
+   "detention": 0,
+   "extras": 500,
+   "total": 19940.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 8.1,
+   "wait_hours": 3
+  },
+  "error": "extras"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0441",
+   "rate_per_t": 2400,
+   "weight_t": 23.6,
+   "detention": 0,
+   "extras": 0,
+   "total": 56640.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 23.6,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0442",
+   "rate_per_t": 2400,
+   "weight_t": 8.4,
+   "detention": 0,
+   "extras": 0,
+   "total": 20160.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 8.4,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0443",
+   "rate_per_t": 2400,
+   "weight_t": 11.3,
+   "detention": 0,
+   "extras": 0,
+   "total": 27120.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 9.8,
+   "wait_hours": 3
+  },
+  "error": "weight"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0444",
+   "rate_per_t": 2650,
+   "weight_t": 24.2,
+   "detention": 0,
+   "extras": 0,
+   "total": 64130.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 24.2,
+   "wait_hours": 3
+  },
+  "error": "rate"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0445",
+   "rate_per_t": 2650,
+   "weight_t": 21.4,
+   "detention": 0,
+   "extras": 0,
+   "total": 56710.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 21.4,
+   "wait_hours": 3
+  },
+  "error": "rate"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0446",
+   "rate_per_t": 2400,
+   "weight_t": 21.9,
+   "detention": 0,
+   "extras": 0,
+   "total": 52560.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 21.9,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0447",
+   "rate_per_t": 2400,
+   "weight_t": 23.8,
+   "detention": 0,
+   "extras": 0,
+   "total": 57120.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 23.8,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0448",
+   "rate_per_t": 2400,
+   "weight_t": 8.1,
+   "detention": 0,
+   "extras": 0,
+   "total": 19440.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 8.1,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0449",
+   "rate_per_t": 2400,
+   "weight_t": 22.0,
+   "detention": 0,
+   "extras": 0,
+   "total": 52800.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 22.0,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0450",
+   "rate_per_t": 2400,
+   "weight_t": 18.3,
+   "detention": 0,
+   "extras": 0,
+   "total": 43920.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 18.3,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0451",
+   "rate_per_t": 2400,
+   "weight_t": 24.1,
+   "detention": 0,
+   "extras": 0,
+   "total": 57840.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 22.6,
+   "wait_hours": 3
+  },
+  "error": "weight"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0452",
+   "rate_per_t": 2400,
+   "weight_t": 14.2,
+   "detention": 0,
+   "extras": 500,
+   "total": 34580.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 14.2,
+   "wait_hours": 3
+  },
+  "error": "extras"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0453",
+   "rate_per_t": 2400,
+   "weight_t": 9.3,
+   "detention": 0,
+   "extras": 0,
+   "total": 22320.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 9.3,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0454",
+   "rate_per_t": 2400,
+   "weight_t": 14.7,
+   "detention": 0,
+   "extras": 0,
+   "total": 35280.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 14.7,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0455",
+   "rate_per_t": 2400,
+   "weight_t": 12.2,
+   "detention": 0,
+   "extras": 0,
+   "total": 29280.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 12.2,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0456",
+   "rate_per_t": 2400,
+   "weight_t": 20.5,
+   "detention": 0,
+   "extras": 0,
+   "total": 49200.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 19.0,
+   "wait_hours": 3
+  },
+  "error": "weight"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0457",
+   "rate_per_t": 2400,
+   "weight_t": 17.4,
+   "detention": 0,
+   "extras": 0,
+   "total": 41760.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 17.4,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0458",
+   "rate_per_t": 2650,
+   "weight_t": 10.7,
+   "detention": 0,
+   "extras": 0,
+   "total": 28355.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 10.7,
+   "wait_hours": 3
+  },
+  "error": "rate"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0459",
+   "rate_per_t": 2400,
+   "weight_t": 23.0,
+   "detention": 0,
+   "extras": 0,
+   "total": 55200.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 23.0,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0460",
+   "rate_per_t": 2400,
+   "weight_t": 12.5,
+   "detention": 0,
+   "extras": 0,
+   "total": 30000.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 12.5,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0461",
+   "rate_per_t": 2650,
+   "weight_t": 11.5,
+   "detention": 0,
+   "extras": 0,
+   "total": 30475.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 11.5,
+   "wait_hours": 3
+  },
+  "error": "rate"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0462",
+   "rate_per_t": 2400,
+   "weight_t": 18.0,
+   "detention": 0,
+   "extras": 0,
+   "total": 43200.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 16.5,
+   "wait_hours": 3
+  },
+  "error": "weight"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0463",
+   "rate_per_t": 2400,
+   "weight_t": 10.9,
+   "detention": 0,
+   "extras": 0,
+   "total": 26160.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 10.9,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0464",
+   "rate_per_t": 2400,
+   "weight_t": 15.1,
+   "detention": 0,
+   "extras": 500,
+   "total": 36740.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 15.1,
+   "wait_hours": 3
+  },
+  "error": "extras"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0465",
+   "rate_per_t": 2400,
+   "weight_t": 23.2,
+   "detention": 0,
+   "extras": 0,
+   "total": 55680.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 23.2,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0466",
+   "rate_per_t": 2400,
+   "weight_t": 20.7,
+   "detention": 0,
+   "extras": 0,
+   "total": 49680.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 20.7,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0467",
+   "rate_per_t": 2400,
+   "weight_t": 21.3,
+   "detention": 0,
+   "extras": 0,
+   "total": 51120.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 21.3,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0468",
+   "rate_per_t": 2400,
+   "weight_t": 13.0,
+   "detention": 0,
+   "extras": 500,
+   "total": 31700.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 13.0,
+   "wait_hours": 3
+  },
+  "error": "extras"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0469",
+   "rate_per_t": 2400,
+   "weight_t": 12.6,
+   "detention": 0,
+   "extras": 0,
+   "total": 30240.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 12.6,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0470",
+   "rate_per_t": 2400,
+   "weight_t": 20.5,
+   "detention": 0,
+   "extras": 0,
+   "total": 49200.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 20.5,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0471",
+   "rate_per_t": 2400,
+   "weight_t": 15.5,
+   "detention": 0,
+   "extras": 0,
+   "total": 37200.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 15.5,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0472",
+   "rate_per_t": 2400,
+   "weight_t": 12.2,
+   "detention": 0,
+   "extras": 0,
+   "total": 29280.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 12.2,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0473",
+   "rate_per_t": 2400,
+   "weight_t": 12.8,
+   "detention": 0,
+   "extras": 500,
+   "total": 31220.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 12.8,
+   "wait_hours": 3
+  },
+  "error": "extras"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0474",
+   "rate_per_t": 2400,
+   "weight_t": 11.2,
+   "detention": 0,
+   "extras": 0,
+   "total": 26880.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 11.2,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0475",
+   "rate_per_t": 2400,
+   "weight_t": 14.7,
+   "detention": 0,
+   "extras": 0,
+   "total": 35280.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 14.7,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0476",
+   "rate_per_t": 2400,
+   "weight_t": 16.6,
+   "detention": 0,
+   "extras": 0,
+   "total": 39840.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 16.6,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0477",
+   "rate_per_t": 2400,
+   "weight_t": 19.0,
+   "detention": 0,
+   "extras": 0,
+   "total": 45600.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 19.0,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0478",
+   "rate_per_t": 2400,
+   "weight_t": 19.1,
+   "detention": 0,
+   "extras": 0,
+   "total": 45840.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 19.1,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0479",
+   "rate_per_t": 2400,
+   "weight_t": 11.2,
+   "detention": 0,
+   "extras": 0,
+   "total": 26880.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 9.7,
+   "wait_hours": 3
+  },
+  "error": "weight"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0480",
+   "rate_per_t": 2400,
+   "weight_t": 23.0,
+   "detention": 0,
+   "extras": 0,
+   "total": 55200.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 23.0,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0481",
+   "rate_per_t": 2400,
+   "weight_t": 22.3,
+   "detention": 0,
+   "extras": 0,
+   "total": 53520.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 22.3,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0482",
+   "rate_per_t": 2400,
+   "weight_t": 8.7,
+   "detention": 0,
+   "extras": 0,
+   "total": 20880.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 8.7,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0483",
+   "rate_per_t": 2400,
+   "weight_t": 12.0,
+   "detention": 0,
+   "extras": 0,
+   "total": 28800.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 12.0,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0484",
+   "rate_per_t": 2400,
+   "weight_t": 11.2,
+   "detention": 0,
+   "extras": 500,
+   "total": 27380.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 11.2,
+   "wait_hours": 3
+  },
+  "error": "extras"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0485",
+   "rate_per_t": 2400,
+   "weight_t": 11.3,
+   "detention": 0,
+   "extras": 0,
+   "total": 27120.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 11.3,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0486",
+   "rate_per_t": 2400,
+   "weight_t": 14.3,
+   "detention": 0,
+   "extras": 0,
+   "total": 34320.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 14.3,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0487",
+   "rate_per_t": 2400,
+   "weight_t": 15.6,
+   "detention": 0,
+   "extras": 0,
+   "total": 37440.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 15.6,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0488",
+   "rate_per_t": 2400,
+   "weight_t": 21.2,
+   "detention": 0,
+   "extras": 0,
+   "total": 50880.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 21.2,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0489",
+   "rate_per_t": 2400,
+   "weight_t": 9.8,
+   "detention": 0,
+   "extras": 500,
+   "total": 24020.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 9.8,
+   "wait_hours": 3
+  },
+  "error": "extras"
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0490",
+   "rate_per_t": 2400,
+   "weight_t": 20.1,
+   "detention": 0,
+   "extras": 0,
+   "total": 48240.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 20.1,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0491",
+   "rate_per_t": 2400,
+   "weight_t": 11.7,
+   "detention": 0,
+   "extras": 0,
+   "total": 28080.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 11.7,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0492",
+   "rate_per_t": 2400,
+   "weight_t": 13.8,
+   "detention": 0,
+   "extras": 0,
+   "total": 33120.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 13.8,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0493",
+   "rate_per_t": 2400,
+   "weight_t": 11.5,
+   "detention": 0,
+   "extras": 0,
+   "total": 27600.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 11.5,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0494",
+   "rate_per_t": 2400,
+   "weight_t": 8.7,
+   "detention": 0,
+   "extras": 0,
+   "total": 20880.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 8.7,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0495",
+   "rate_per_t": 2400,
+   "weight_t": 21.9,
+   "detention": 0,
+   "extras": 0,
+   "total": 52560.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 21.9,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0496",
+   "rate_per_t": 2400,
+   "weight_t": 15.0,
+   "detention": 0,
+   "extras": 0,
+   "total": 36000.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 15.0,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0497",
+   "rate_per_t": 2400,
+   "weight_t": 11.1,
+   "detention": 0,
+   "extras": 0,
+   "total": 26640.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 11.1,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0498",
+   "rate_per_t": 2400,
+   "weight_t": 9.3,
+   "detention": 0,
+   "extras": 0,
+   "total": 22320.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 9.3,
+   "wait_hours": 3
+  },
+  "error": null
+ },
+ {
+  "bill": {
+   "vendor": "V1",
+   "lr_no": "LR0499",
+   "rate_per_t": 2400,
+   "weight_t": 21.5,
+   "detention": 800,
+   "extras": 0,
+   "total": 52400.0
+  },
+  "contract": {
+   "rate_per_t": 2400,
+   "free_hours": 6,
+   "detention_per_hour": 200
+  },
+  "proof": {
+   "weight_t": 21.5,
+   "wait_hours": 3
+  },
+  "error": "detention"
+ }
+]
