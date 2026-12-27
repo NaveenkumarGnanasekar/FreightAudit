@@ -1,48 +1,100 @@
 # FreightAudit
-<<<<<<< HEAD
-Catches overcharges in transport bills.
 
-## Run
-    docker compose up --build      # web :5173, API docs :8000/docs
-    pip install -r backend/requirements.txt
-    make test eval
+**Catch overcharges in transport bills before you pay them.**
 
-Dev login: admin@example.com / change-me-123 (change before any deployment).
+![FreightAudit home page](docs/images/home.png)
 
-## Status
-Working: rules (rate, weight, detention, extras, duplicate, shortage flag), audit API, login with roles, saved bills, one demo screen, data generator, tests.
-To build: database migrations, OCR/LLM extraction, matching, tax check, ML models, review assistant, dispute workflow, portal, integrations.
+## The problem
 
-Evaluation uses synthetic data made to match the rules, so it is a sanity check, not real-world accuracy.
-=======
+Manufacturers and distributors receive many transport invoices. Each should be checked against the rate contract, proof of delivery (POD) and weight slip. When volumes are high, checks get skipped and wrong charges get paid.
 
-Catch overcharges in transport bills before they are paid.
+## The solution
 
-## Problem
-Manufacturers and distributors receive many transport invoices. Each should be
-checked against the rate contract, proof of delivery and weight slip. At high
-volume, checks get skipped and wrong charges get paid.
+FreightAudit reads the three documents, matches them by LR number, finds the contract for the trip date and recalculates the charges. Flagged bills go to a person, who approves or disputes them. Money is calculated by fixed rules, not by an AI model.
 
-## Solution
-FreightAudit compares what was billed with what should have been billed, and
-flags differences for a person to review. Money is calculated by fixed rules,
-not by an AI model.
+## Screenshots
 
-## Working now
-- Rate, weight, detention, extra charge and duplicate checks
-- Shortage flag for manual review
-- Audit API (FastAPI) and a demo screen (React)
-- Synthetic bill generator, evaluation script and unit tests
+### Upload and verify
+![Document upload](docs/images/upload.png)
 
-## Planned
-OCR and LLM extraction, document matching, database, login and roles,
-dispute workflow, transporter portal, ML models and ERP integration.
+### Audit
+![Audit result](docs/images/audit.png)
 
-## Run
-    docker compose up --build
-Demo: http://localhost:5173 · API docs: http://localhost:8000/docs
+### Exception review
+![Exception queue and evidence](docs/images/exceptions.png)
 
-## Note
-Evaluation uses synthetic data built to match the rules. It checks that the
-code behaves as intended and does not measure real-world accuracy.
->>>>>>> c166077caf9b88c329d011c5823808c8dd8b2865
+### Overview
+![Savings dashboard](docs/images/overview.png)
+
+## Architecture
+
+```mermaid
+flowchart TD
+    U[Accounts team] --> W[React web app]
+    W --> A[FastAPI: login and roles]
+    A --> O[Image cleanup and Tesseract OCR]
+    O --> V[Field extraction and human check]
+    V --> M[Match bill, POD, weight slip, contract]
+    M --> R[Audit rules]
+    R --> Q[Exception review and disputes]
+    Q --> D[(PostgreSQL)]
+    D --> B[Dashboard and Isolation Forest]
+```
+
+The [target architecture](docs/architecture.png) also includes parts that are **not built yet**.
+
+## Features
+
+- Checks for rate, weight, detention, extra charges and duplicate bills, plus a shortage flag
+- Roles: admin, accounts executive, accounts manager, auditor
+- Exception queue, dispute tracking, transporter scorecard and CSV export
+- Advisory unusual-bill detection (needs 20 audited bills)
+
+## Tech stack
+
+React, Vite, FastAPI, SQLAlchemy, PostgreSQL, Tesseract, Pillow, scikit-learn, Docker Compose
+
+## Run it
+
+```bash
+docker compose up --build
+```
+
+- Web app: http://localhost:5173
+- API docs: http://localhost:8000/docs
+- Development login: `admin@example.com` / `change-me-123`
+
+The login and secret key in `docker-compose.yml` are for development only.
+
+### Try the sample
+
+1. Upload the three files in `data/samples/`, choosing the matching document type.
+2. Under **Audit**, save a contract: Sri Ganesh Roadways, 1 April 2026 to 31 March 2027, ₹2,400 per tonne, 6 free hours, ₹200 detention per hour.
+3. Run the audit with the bill's document number. The expected overcharge is ₹10,120.
+
+## Evaluation
+
+24 generated document sets per scan type, after image cleanup:
+
+| Scan type | Fields correct | Sets sent to a person |
+|---|---|---|
+| Clean | 99.7% | 2 |
+| Tilted | 99.3% | 5 |
+| Blurred | 97.6% | 10 |
+| Low resolution | 99.7% | 1 |
+| Noisy | 35.8% | 24 |
+
+Among automatic decisions there were no missed overcharges or false alarms. These are computer-generated documents with simple layouts, so real scans will likely do worse.
+
+## Tests
+
+```bash
+docker compose run --rm --no-deps backend pytest
+```
+
+## Limitations and planned work
+
+- Reads `Label: value` layouts only, not tables or handwriting
+- Noisy scans are not usable
+- No GST check, database migrations or background processing yet
+- Planned: review assistant, transporter portal and ERP, GPS and FASTag integrations
